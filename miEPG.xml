@@ -514,7 +514,7 @@
   </programme>
   <programme start="20261224103500 +0100" stop="20261224145500 +0100" channel="La 1 HD">
     <title>Mañaneros 360 T3 E89</title>
-    <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.4/10</sub-title>
     <desc>(Información,Informativo) Mañaneros es el magacine matinal de entretenimiento de TVE, que recoge la actualidad con rigor y en tiempo real., de una manera ágil, amable e interactiva.
 · País: España
 · Dirección: Rosa Balsera, Joseba Gast, Juan Lopez-Pastor.
@@ -525,10 +525,10 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>7.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224145500 +0100" stop="20261224153500 +0100" channel="La 1 HD">
+  <programme start="20261224145500 +0100" stop="20261224153000 +0100" channel="La 1 HD">
     <title>Telediario 1</title>
     <sub-title>2014 | ★6.2/10</sub-title>
     <desc>(Información,Informativo) El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.
@@ -541,7 +541,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224153500 +0100" stop="20261224154000 +0100" channel="La 1 HD">
+  <programme start="20261224153000 +0100" stop="20261224153600 +0100" channel="La 1 HD">
     <title>Deportes 1</title>
     <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Actualidad deportiva diaria nacional e internacional.
@@ -556,7 +556,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224154000 +0100" stop="20261224154500 +0100" channel="La 1 HD">
+  <programme start="20261224153600 +0100" stop="20261224153900 +0100" channel="La 1 HD">
     <title>El tiempo</title>
     <sub-title>2014 | TP | ★6.2/10</sub-title>
     <desc>(Información,Meteorología) Información sobre la previsión meteorológica de TVE.
@@ -571,7 +571,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224154500 +0100" stop="20261224155500 +0100" channel="La 1 HD">
+  <programme start="20261224153900 +0100" stop="20261224155000 +0100" channel="La 1 HD">
     <title>Informativo territorial 2</title>
     <sub-title>2023 | TP | ★6.0/10</sub-title>
     <desc>(Información,Informativo) Espacio de emisión del informativo de cada centro territorial de TVE.
@@ -585,7 +585,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224155500 +0100" stop="20261224175500 +0100" channel="La 1 HD">
+  <programme start="20261224155000 +0100" stop="20261224175600 +0100" channel="La 1 HD">
     <title>Tú a Boston y yo a California</title>
     <sub-title>1961 | TP | ★6.2/10</sub-title>
     <desc>(Cine,Comedia) Dos chicas se conocen en un campamento de verano y, aunque tienen una educación muy diferente, se parecen en todo.
@@ -605,7 +605,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224175500 +0100" stop="20261224184000 +0100" channel="La 1 HD">
+  <programme start="20261224175600 +0100" stop="20261224184000 +0100" channel="La 1 HD">
     <title>Valle Salvaje T4 E132</title>
     <sub-title>2026 | ⑫</sub-title>
     <desc>(Series,Telenovela) Braulio intenta convencer a Manuela de que deje de castigarse por el daño causado.
@@ -613,12 +613,11 @@
 · Reparto: Rocío Suárez de Puga, Manuela Velasco, José Manuel Seda, Marina Sabadell, Mari Paz Sayago, Chechu Salgado.
 · Productora: Bambú Producciones.</desc>
     <category>Series, Telenovela</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTVEP4490689"/>
     <rating system="ES">
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224184000 +0100" stop="20261224193500 +0100" channel="La 1 HD">
+  <programme start="20261224184000 +0100" stop="20261224194300 +0100" channel="La 1 HD">
     <title>La Promesa T1 E976</title>
     <sub-title>2026 | ⑫</sub-title>
     <desc>(Series,Drama) El sargento Vargas detiene a Leocadia por la muerte de Trini, pero Máximo intercede.
@@ -629,7 +628,7 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224193500 +0100" stop="20261224203000 +0100" channel="La 1 HD">
+  <programme start="20261224194300 +0100" stop="20261224203000 +0100" channel="La 1 HD">
     <title>La Promesa T1 E977</title>
     <sub-title>2026 | ⑫</sub-title>
     <desc>(Series,Drama) Máximo exige la verdad a Leocadia, ¿mató ella a Trini?
@@ -2486,7 +2485,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261224153500 +0100" stop="20261224162500 +0100" channel="La 2">
+  <programme start="20261224153500 +0100" stop="20261224162600 +0100" channel="La 2">
     <title>Saber y ganar T30 E690</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Entretenimiento,Concurso) Programas ESPECIALES DE NAVIDAD. Primero de los 14 programas en los que participarán estudiantes de 4o de la ESO.Concursantes: IES ANTONIO MACHADO (SORIA), IES TRES MOLINOS (HUELVA).
@@ -2498,7 +2497,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261224162500 +0100" stop="20261224172000 +0100" channel="La 2">
+  <programme start="20261224162600 +0100" stop="20261224172000 +0100" channel="La 2">
     <title>El Salvaje Mar Báltico: Entre Dinamarca y Letonia</title>
     <sub-title>2017 | TP | ★6.8/10</sub-title>
     <desc>(Documentales,Naturaleza) El Báltico cobija gran diversidad de fauna en sus aguas y en las costas que baña.
@@ -2515,7 +2514,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224172000 +0100" stop="20261224175000 +0100" channel="La 2">
+  <programme start="20261224172000 +0100" stop="20261224175100 +0100" channel="La 2">
     <title>Un año cazando en las montañas · Un año en las montañas</title>
     <sub-title>2025 | TP</sub-title>
     <desc>(Documentales,Naturaleza) Recorremos la cordillera de los Alpes durante doce meses para conocer la gestión y caza de ungulados en estas cumbres italianas donde rebecos, corzos y venados se esfuerzan en superar serias dificultades como el clima o los depredadores.
@@ -2527,7 +2526,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261224175000 +0100" stop="20261224182000 +0100" channel="La 2">
+  <programme start="20261224175100 +0100" stop="20261224182100 +0100" channel="La 2">
     <title>La intrépida reina de la noche</title>
     <sub-title>2024 | TP</sub-title>
     <desc>(Documentales,Naturaleza) La intrépida reina de la noche -.
@@ -2541,7 +2540,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261224182000 +0100" stop="20261224191000 +0100" channel="La 2">
+  <programme start="20261224182100 +0100" stop="20261224191200 +0100" channel="La 2">
     <title>Caminando entre dinosaurios · La huérfana Triceratops</title>
     <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Naturaleza) Hace 66 millones de años, una cría de Triceratops tuvo que aprender a sobrevivir sola. Hoy, paleontólogos han descubierto sus fósiles para que podamos revivir los peligros a los que tuvo que enfrentarse, entre ellos al temible T-rex.
@@ -2556,7 +2555,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224191000 +0100" stop="20261224200000 +0100" channel="La 2">
+  <programme start="20261224191200 +0100" stop="20261224200300 +0100" channel="La 2">
     <title>Caminando entre dinosaurios · La lucha en el río del Spinosaurus</title>
     <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Naturaleza) En el norte de África, hace cien millones de años, un padre Spinosaurus debe embarcarse en un peligroso viaje para alimentar a sus crías. Para llegar a su destino, debe guiar a su joven familia a través de uno de los entornos más mortíferos.
@@ -2571,7 +2570,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224200000 +0100" stop="20261224210000 +0100" channel="La 2">
+  <programme start="20261224200300 +0100" stop="20261224210000 +0100" channel="La 2">
     <title>Los conciertos de La 2 T28 · Concierto Navidad Capilla Palacio Real 2026</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Música,Concierto) Retransmisión de un concierto de la Orquestra Sinfónica o del Coro de RTVE.
@@ -2917,7 +2916,7 @@
   </programme>
   <programme start="20261225181500 +0100" stop="20261225190500 +0100" channel="La 2">
     <title>Caminando entre dinosaurios · Los hermanos Utahraptor</title>
-    <sub-title>2025 | TP | ★6.2/10</sub-title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Naturaleza) Utah, hace 130 millones de años, una manada de dinosaurios lucha por alcanzar la edad adulta, perseguidos por un grupo de Utahraptors, uno de los mayores depredadores. Una lucha a vida o muerte que culmina en un enfrentamiento final.
 · País: Reino Unido
 · Producción: Kirsty Wilson.</desc>
@@ -2927,7 +2926,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261225190500 +0100" stop="20261225195500 +0100" channel="La 2">
@@ -5150,7 +5149,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261224145800 +0100" stop="20261224153000 +0100" channel="Antena 3 HD">
+  <programme start="20261224145800 +0100" stop="20261224152800 +0100" channel="Antena 3 HD">
     <title>Antena 3 Noticias 1</title>
     <sub-title>★6.6/10</sub-title>
     <desc>(Información,Informativo) Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias más relevantes que han ocurrido a lo largo de la jornada de la mano de Sandra Golpe.
@@ -5162,7 +5161,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224153000 +0100" stop="20261224153500 +0100" channel="Antena 3 HD">
+  <programme start="20261224152800 +0100" stop="20261224153600 +0100" channel="Antena 3 HD">
     <title>Deportes 1</title>
     <sub-title>2013 | ★6.0/10</sub-title>
     <desc>(Información,Deportes) Espacio de mediodía de Antena 3 dedicado a la información deportiva, presentado por Rocío Martínez, Alba Dueñas y Angie Rigueiro. Un repaso a los resultados deportivos de la jornada en el ámbito nacional e internacional.
@@ -5174,7 +5173,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224153500 +0100" stop="20261224154000 +0100" channel="Antena 3 HD">
+  <programme start="20261224153600 +0100" stop="20261224155000 +0100" channel="Antena 3 HD">
     <title>Al detalle T1 E367</title>
     <sub-title>2026 | ⑫</sub-title>
     <desc>(Información,Informativo) Espacio informativo dedicado al análisis en profundidad de temas de interés para la sociedad y cuestiones relevantes de la actualidad.
@@ -5185,7 +5184,7 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224154000 +0100" stop="20261224154500 +0100" channel="Antena 3 HD">
+  <programme start="20261224155000 +0100" stop="20261224155600 +0100" channel="Antena 3 HD">
     <title>Tu tiempo con Roberto Brasero</title>
     <sub-title>★6.2/10</sub-title>
     <desc>(Información,Meteorología) Tras el informativo, Roberto Brasero presenta este espacio que ofrece al espectador una información meteorológica cercana y directa, así como todos los aspectos que afectan al medio ambiente del planeta.
@@ -5197,7 +5196,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224154500 +0100" stop="20261224170000 +0100" channel="Antena 3 HD">
+  <programme start="20261224155600 +0100" stop="20261224170000 +0100" channel="Antena 3 HD">
     <title>Sueños de libertad T1 E717</title>
     <sub-title>2024 | ⑫</sub-title>
     <desc>(Series,Drama) Begoña Montes es una mujer atrapada en un matrimonio abusivo que busca la libertad para ella y su hijastra. Pero la España de 1958 no promete grandes oportunidades para una mujer sola.
@@ -5208,7 +5207,7 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224170000 +0100" stop="20261224193000 +0100" channel="Antena 3 HD">
+  <programme start="20261224170000 +0100" stop="20261224192500 +0100" channel="Antena 3 HD">
     <title>Y ahora, Sonsoles T5 E1060</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Entretenimiento,Magacín) Programa de actualidad en directo presentado por Sonsoles Ónega. Contará con los mejores invitados y colaboradores en plató para comentar las noticias y sucesos más relevantes de cada día.
@@ -5219,7 +5218,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261224193000 +0100" stop="20261224203000 +0100" channel="Antena 3 HD">
+  <programme start="20261224192500 +0100" stop="20261224203000 +0100" channel="Antena 3 HD">
     <title>Pasapalabra T5 E1680</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Entretenimiento,Concurso) Concurso de habilidad lingüística entre dos equipos formados por famosos y concursantes.
@@ -7279,7 +7278,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224145600 +0100" stop="20261224151000 +0100" channel="Cuatro HD">
+  <programme start="20261224145600 +0100" stop="20261224151400 +0100" channel="Cuatro HD">
     <title>ElDesmarque de Cuatro mediodía. Lunes a viernes</title>
     <sub-title>2026 | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Espacio que analiza los temas más relevantes de la actualidad futbolística y de otros deportes. Además, "El Desmarque de Cuatro" ofrece imágenes curiosas del universo deportivo.
@@ -7291,7 +7290,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224151000 +0100" stop="20261224153000 +0100" channel="Cuatro HD">
+  <programme start="20261224151400 +0100" stop="20261224153200 +0100" channel="Cuatro HD">
     <title>El tiempo</title>
     <sub-title>2017 | ★6.0/10</sub-title>
     <desc>(Información,Meteorología) Espacio informativo que ofrece la previsión meteorológica.
@@ -7303,7 +7302,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224153000 +0100" stop="20261224190000 +0100" channel="Cuatro HD">
+  <programme start="20261224153200 +0100" stop="20261224185900 +0100" channel="Cuatro HD">
     <title>Todo es mentira T11 E102</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Entretenimiento,Magacín) Espacio que analiza las noticias falsas y los bulos que inundan las páginas de los diarios y las redes sociales. Risto Mejide y su equipo ponen humor a este ácido análisis de la actualidad.
@@ -7314,7 +7313,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261224190000 +0100" stop="20261224200000 +0100" channel="Cuatro HD">
+  <programme start="20261224185900 +0100" stop="20261224200000 +0100" channel="Cuatro HD">
     <title>Lo sabe, no lo sabe T2 E19</title>
     <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Entretenimiento,Concurso) Xuso Jones recorre la geografía española para hacer participar a la ciudadanía en un concurso de preguntas, en el que pueden ganar hasta 50.000 euros.
@@ -9118,7 +9117,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261224145600 +0100" stop="20261224153500 +0100" channel="Telecinco HD">
+  <programme start="20261224145600 +0100" stop="20261224153700 +0100" channel="Telecinco HD">
     <title>Informativos Telecinco</title>
     <sub-title>2025 | ★6.0/10</sub-title>
     <desc>(Información,Informativo) Edición de mediodía de Informativos Telecinco que ofrece los acontecimientos más relevantes acaecidos durante la mañana. Las principales noticias de ámbito nacional e internacional son recogidas por Isabel Jiménez y Ángeles Blanco.
@@ -9131,7 +9130,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224153500 +0100" stop="20261224154500 +0100" channel="Telecinco HD">
+  <programme start="20261224153700 +0100" stop="20261224155000 +0100" channel="Telecinco HD">
     <title>El Desmarque Telecinco</title>
     <sub-title>2026 | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) El mundo del deporte es el protagonista de este programa, en el que el periodista Manu Carreño presenta la actualidad y las últimas noticias de la jornada.
@@ -9143,7 +9142,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224154500 +0100" stop="20261224155000 +0100" channel="Telecinco HD">
+  <programme start="20261224155000 +0100" stop="20261224155900 +0100" channel="Telecinco HD">
     <title>El tiempo</title>
     <sub-title>2017 | ★6.0/10</sub-title>
     <desc>(Información,Meteorología) Espacio informativo que ofrece la previsión meteorológica.
@@ -9155,7 +9154,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224155000 +0100" stop="20261224183000 +0100" channel="Telecinco HD">
+  <programme start="20261224155900 +0100" stop="20261224183000 +0100" channel="Telecinco HD">
     <title>La tarde se mueve T1 E56</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Entretenimiento,Magacín) Ion Aramendi y sus colaboradores te traen de lunes a viernes la última hora de la actualidad y la crónica social.
@@ -9166,7 +9165,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261224183000 +0100" stop="20261224193000 +0100" channel="Telecinco HD">
+  <programme start="20261224183000 +0100" stop="20261224192500 +0100" channel="Telecinco HD">
     <title>Rueda la Letra T1 E92</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Entretenimiento,Concurso) Carlos Sobera se pone al frente y una divertida competición basada en las palabras en la que concursantes y famosos jugarán en equipo para alcanzar el gran desafío final: 'La Rueda'.
@@ -9177,7 +9176,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261224193000 +0100" stop="20261224204500 +0100" channel="Telecinco HD">
+  <programme start="20261224192500 +0100" stop="20261224204500 +0100" channel="Telecinco HD">
     <title>¡Allá tú! Diarios T5 E56</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Entretenimiento,Concurso) Regreso del mítico concurso que pone a prueba la capacidad de negociación de los concursantes. Pone a prueba la capacidad de negociación, intuición y templanza a la hora de tomar decisiones de 22 concursantes en cada programa.
@@ -9583,7 +9582,7 @@
     <desc>(Entretenimiento,Magacín) Espacio informativo dedicado al mundo del motor que se adentra en todos los ámbitos relacionados con los automóviles, como el deporte o los nuevos modelos de coches. Incluye entrevistas en profundidad sobre el sector del motor.
 · País: España</desc>
     <category>Entretenimiento, Magacín</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MT5P4326890"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MT5P4491251"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -11036,7 +11035,7 @@
       <value>10.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224142400 +0100" stop="20261224151000 +0100" channel="La Sexta HD">
+  <programme start="20261224142400 +0100" stop="20261224150700 +0100" channel="La Sexta HD">
     <title>laSexta Noticias</title>
     <sub-title>2018 | ★6.2/10</sub-title>
     <desc>(Información,Informativo) Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias que han ocurrido a lo largo de la jornada con un tono social y cercano a la calle. Helena Resano es la encargada de presentar este espacio de actualidad.
@@ -11050,7 +11049,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224151000 +0100" stop="20261224152000 +0100" channel="La Sexta HD">
+  <programme start="20261224150700 +0100" stop="20261224152000 +0100" channel="La Sexta HD">
     <title>laSexta Deportes</title>
     <sub-title>2009 | ★5.8/10</sub-title>
     <desc>(Información,Deportes) Conducido por José Luis Sánchez, este espacio ofrece la más completa información deportiva.
@@ -11074,9 +11073,9 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224153000 +0100" stop="20261224170000 +0100" channel="La Sexta HD">
+  <programme start="20261224153000 +0100" stop="20261224170100 +0100" channel="La Sexta HD">
     <title>Zapeando T14 E3257</title>
-    <sub-title>2026 | ⑯</sub-title>
+    <sub-title>2026 | ⑯ | ★10.0/10</sub-title>
     <desc>(Entretenimiento,Humor) Espacio que comenta con humor la actualidad televisiva.
 · País: España</desc>
     <category>Entretenimiento, Humor</category>
@@ -11084,8 +11083,11 @@
     <rating system="ES">
       <value>16</value>
     </rating>
+    <star-rating system="ES">
+      <value>10.0/10</value>
+    </star-rating>
   </programme>
-  <programme start="20261224170000 +0100" stop="20261224200000 +0100" channel="La Sexta HD">
+  <programme start="20261224170100 +0100" stop="20261224200000 +0100" channel="La Sexta HD">
     <title>Dune</title>
     <sub-title>2021 | ⑫ | ★7.2/10</sub-title>
     <desc>(Cine,Ciencia ficción) La historia de Paul Atreides, un joven brillante que ha nacido con un destino más grande que él mismo. En esta epopeya, deberá viajar al planeta más peligroso del universo para asegurar el futuro de su familia y de su gente.
@@ -14106,7 +14108,7 @@
   </programme>
   <programme start="20261224220000 +0100" stop="20261224231000 +0100" channel="Movistar Plus HD">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★9.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -14116,7 +14118,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>9.0/10</value>
+      <value>8.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261224231000 +0100" stop="20261225005300 +0100" channel="Movistar Plus HD">
@@ -14314,7 +14316,7 @@
   </programme>
   <programme start="20261225144300 +0100" stop="20261225155200 +0100" channel="Movistar Plus HD">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★9.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -14324,7 +14326,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>9.0/10</value>
+      <value>8.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261225155200 +0100" stop="20261225180000 +0100" channel="Movistar Plus HD">
@@ -14696,7 +14698,7 @@
   </programme>
   <programme start="20261226205000 +0100" stop="20261226230000 +0100" channel="Movistar Plus HD">
     <title>DIRECTO Jornada 17: Newcastle - Manchester City T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los "citizens" visitan el St James' Park con el objetivo de no descolgarse de la pelea por el título de Premier League.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -14705,7 +14707,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261226230000 +0100" stop="20261227005100 +0100" channel="Movistar Plus HD">
@@ -17120,7 +17122,7 @@
   </programme>
   <programme start="20261227221000 +0100" stop="20261228000200 +0100" channel="M+ Vamos HD">
     <title>Jornada 17: Newcastle - Manchester City T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los "citizens" visitan el St James' Park con el objetivo de no descolgarse de la pelea por el título de Premier League.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -17129,7 +17131,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261228000200 +0100" stop="20261228014300 +0100" channel="M+ Vamos HD">
@@ -17442,7 +17444,7 @@
   </programme>
   <programme start="20261229032300 +0100" stop="20261229051500 +0100" channel="M+ Vamos HD">
     <title>Jornada 17: Newcastle - Manchester City T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los "citizens" visitan el St James' Park con el objetivo de no descolgarse de la pelea por el título de Premier League.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -17451,7 +17453,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261229051500 +0100" stop="20261229072500 +0100" channel="M+ Vamos HD">
@@ -17762,7 +17764,7 @@
   </programme>
   <programme start="20261230061500 +0100" stop="20261230080500 +0100" channel="M+ Vamos HD">
     <title>Jornada 17: Newcastle - Manchester City T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los "citizens" visitan el St James' Park con el objetivo de no descolgarse de la pelea por el título de Premier League.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -17771,7 +17773,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261230080500 +0100" stop="20261230095500 +0100" channel="M+ Vamos HD">
@@ -20511,14 +20513,14 @@
   </programme>
   <programme start="20261224180000 +0100" stop="20261224195000 +0100" channel="Canal Sur Andalucía">
     <title>Andalucía Directo</title>
-    <sub-title>1998 | TP | ★6.2/10</sub-title>
+    <sub-title>1998 | ⑯ | ★6.2/10</sub-title>
     <desc>(Entretenimiento,Magacín) Magacín con reportajes y conexiones en directo sobre temas de interés de Andalucía.
 · País: España
 · Dirección: Modesto Barragán.</desc>
     <category>Entretenimiento, Magacín</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F891073"/>
     <rating system="ES">
-      <value>TP</value>
+      <value>16</value>
     </rating>
     <star-rating system="ES">
       <value>6.2/10</value>
@@ -30966,6 +30968,7 @@
     <desc>(Entretenimiento,Variedades) Nochebuena al compás de extremadura con Juan Bazaga.
 · País: España</desc>
     <category>Entretenimiento, Variedades</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MEXTREMP4483840"/>
   </programme>
   <programme start="20261225003000 +0100" stop="20261225015000 +0100" channel="Canal Extremadura">
     <title>A Belén pastores</title>
@@ -30975,6 +30978,7 @@
 · Dirección: Josema Yuste, Millán Salcedo.
 · Reparto: Roger Alvarez.</desc>
     <category>Entretenimiento</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MEXTREMP3890503"/>
     <star-rating system="ES">
       <value>6.0/10</value>
     </star-rating>
@@ -30996,6 +31000,7 @@
     <desc>(Cultural/Educativo,Ocio y cultura) Zambomba flamenca para celebrar la Navidad.
 · País: España</desc>
     <category>Cultural/Educativo, Ocio y cultura</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MEXTREMP4491002"/>
   </programme>
   <programme start="20261225033000 +0100" stop="20261225055000 +0100" channel="Canal Extremadura">
     <title>Conexión Extremadura</title>
@@ -31071,6 +31076,7 @@
     <desc>(Entretenimiento,Variedades) Nochebuena al compás de extremadura con Juan Bazaga.
 · País: España</desc>
     <category>Entretenimiento, Variedades</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MEXTREMP4483840"/>
   </programme>
   <programme start="20261225124500 +0100" stop="20261225135700 +0100" channel="Canal Extremadura">
     <title>A Belén pastores</title>
@@ -31080,6 +31086,7 @@
 · Dirección: Josema Yuste, Millán Salcedo.
 · Reparto: Roger Alvarez.</desc>
     <category>Entretenimiento</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MEXTREMP3890503"/>
     <star-rating system="ES">
       <value>6.0/10</value>
     </star-rating>
@@ -35651,7 +35658,7 @@
   </programme>
   <programme start="20261224210000 +0100" stop="20261224223800 +0100" channel="M+ Estrenos HD">
     <title>El motín</title>
-    <sub-title>2026 | ⑱ | ★6.2/10</sub-title>
+    <sub-title>2026 | ⑱ | ★6.8/10</sub-title>
     <desc>(Cine,Acción) Acusado del asesinato de su jefe, Cole Reed huye en un carguero mientras intenta probar su inocencia. En su búsqueda, descubre una conspiración internacional que podría cambiar el rumbo de su destino y revelar secretos inesperados.
 · País: Estados Unidos y Reino Unido
 · Dirección: Jean-François Richet.
@@ -35665,7 +35672,7 @@
       <value>18</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261224223800 +0100" stop="20261225001800 +0100" channel="M+ Estrenos HD">
@@ -44993,7 +45000,7 @@
   </programme>
   <programme start="20261225154200 +0100" stop="20261225165800 +0100" channel="M+ Cine Español">
     <title>Olivia y el terremoto invisible</title>
-    <sub-title>2025 | ⑦ | ★6.2/10</sub-title>
+    <sub-title>2025 | ⑦ | ★6.4/10</sub-title>
     <desc>(Cine,Animación) Olivia, su hermano Tim y su madre Ingrid son desahuciados y tienen que empezar de cero. Mientras Ingrid hace malabares, Olivia se inventa una fantasía protectora para su hermano y para ella: todo lo que viven no es real, están rodando una película.
 · País: Bélgica, España y Francia
 · Dirección: Irene Iborra.
@@ -45008,7 +45015,7 @@
       <value>7</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261225165800 +0100" stop="20261225182300 +0100" channel="M+ Cine Español">
@@ -50580,7 +50587,7 @@
   </programme>
   <programme start="20261224233400 +0100" stop="20261225004500 +0100" channel="M+ Originales HD">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★9.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -50590,7 +50597,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>9.0/10</value>
+      <value>8.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261225004500 +0100" stop="20261225025000 +0100" channel="M+ Originales HD">
@@ -50945,7 +50952,7 @@
   </programme>
   <programme start="20261225173800 +0100" stop="20261225184900 +0100" channel="M+ Originales HD">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★9.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -50955,7 +50962,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>9.0/10</value>
+      <value>8.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261225184900 +0100" stop="20261225191900 +0100" channel="M+ Originales HD">
@@ -51009,7 +51016,7 @@
   </programme>
   <programme start="20261225223000 +0100" stop="20261225234100 +0100" channel="M+ Originales HD">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★9.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -51019,7 +51026,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>9.0/10</value>
+      <value>8.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261225234100 +0100" stop="20261226005400 +0100" channel="M+ Originales HD">
@@ -56173,7 +56180,7 @@
   </programme>
   <programme start="20261225012700 +0100" stop="20261225025900 +0100" channel="TCM HD">
     <title>Mudar de vida</title>
-    <sub-title>1966 | ⑫ | ★6.0/10</sub-title>
+    <sub-title>1966 | ⑫ | ★6.2/10</sub-title>
     <desc>(Cine,Drama) Tras una temporada en el servicio miliar de Angola, un soldado regresa a casa y encuentra que su querida se ha casado con su hermano.
 · País: Portugal
 · Dirección: Paulo Rocha.
@@ -56186,7 +56193,7 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261225025900 +0100" stop="20261225043800 +0100" channel="TCM HD">
@@ -68317,7 +68324,7 @@
 · Dirección: Edward Bennett, Renny Rye, Andy Wilson, Richard Spence, Ross Devenish, Andrew Grieve, Brian Farnham.
 · Reparto: David Suchet, Hugh Fraser, Philip Jackson, Pauline Moran, David Yelland, Zoë Wanamaker, Dorian Healy, David Troughton.</desc>
     <category>Series, Drama, Suspense</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5222664.jpg"/>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg"/>
     <rating system="ES">
       <value>12</value>
     </rating>
@@ -68330,21 +68337,26 @@
 · Dirección: Edward Bennett, Renny Rye, Andy Wilson, Richard Spence, Ross Devenish, Andrew Grieve, Brian Farnham.
 · Reparto: David Suchet, Hugh Fraser, Philip Jackson, Pauline Moran, David Yelland, Zoë Wanamaker.</desc>
     <category>Series, Drama, Suspense</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5222664.jpg"/>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg"/>
     <rating system="ES">
       <value>12</value>
     </rating>
   </programme>
   <programme start="20261224184500 +0100" stop="20261224202600 +0100" channel="Squirrel 2">
-    <title>MISS MARPLE</title>
-    <sub-title>1971 | ⑯</sub-title>
-    <desc>(Series,Drama)
-· País: Reino Unido, Estados Unidos</desc>
-    <category>Series, Drama</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_6062854.jpg"/>
+    <title>Agatha Christie: Miss Marple T3 E2 · Inocencia trágica</title>
+    <sub-title>2007 | ⑯ | ★7.9/10</sub-title>
+    <desc>(Series,Drama,Suspense) Después del asesinato de Racherl Argyle, su hijo es acusado y ahorcado. Pero años después, un extraño personaje aparece para convencer a la familia de que el ejecutado era inocente.
+· País: Reino Unido, Estados Unidos
+· Dirección: Agatha Christie, Dan Zeff, Nicolas Winding Refn, Andy Wilson, David Moore, Charlie Palmer, Edward Hall, Peter Medak.
+· Reparto: Geraldine McEwan, Julia McKenzie, Stephen Churchett, Isabella Parriss, Joanna Lumley, Martine McCutcheon, Robert Powell, Neil Stuke, Robin Soans, Liane Rudolph, Andrea Aust.</desc>
+    <category>Series, Drama, Suspense</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_6138253.jpg"/>
     <rating system="ES">
       <value>16</value>
     </rating>
+    <star-rating system="ES">
+      <value>7.9/10</value>
+    </star-rating>
   </programme>
   <programme start="20261224202600 +0100" stop="20261224220000 +0100" channel="Squirrel 2">
     <title>Los asesinatos de Midsomer T18 E6 · Cosecha de almas</title>
@@ -68722,7 +68734,7 @@
 · Dirección: Edward Bennett, Renny Rye, Andy Wilson, Richard Spence, Ross Devenish, Andrew Grieve, Brian Farnham.
 · Reparto: David Suchet, Hugh Fraser, Philip Jackson, Pauline Moran, David Yelland, Zoë Wanamaker.</desc>
     <category>Series, Drama, Suspense</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5222664.jpg"/>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg"/>
     <rating system="ES">
       <value>12</value>
     </rating>
@@ -68735,21 +68747,26 @@
 · Dirección: Edward Bennett, Renny Rye, Andy Wilson, Richard Spence, Ross Devenish, Andrew Grieve, Brian Farnham.
 · Reparto: David Suchet, Hugh Fraser, Philip Jackson, Pauline Moran, David Yelland, Zoë Wanamaker.</desc>
     <category>Series, Drama, Suspense</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5222664.jpg"/>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg"/>
     <rating system="ES">
       <value>12</value>
     </rating>
   </programme>
   <programme start="20261225184700 +0100" stop="20261225202100 +0100" channel="Squirrel 2">
-    <title>MISS MARPLE</title>
-    <sub-title>1971 | ⑯</sub-title>
-    <desc>(Series,Drama)
-· País: Reino Unido, Estados Unidos</desc>
-    <category>Series, Drama</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_6062854.jpg"/>
+    <title>Agatha Christie: Miss Marple T3 E1 · En el Hotel Bertram</title>
+    <sub-title>2007 | ⑯ | ★7.9/10</sub-title>
+    <desc>(Series,Drama,Suspense) Mientras la señorita Marple pasa unas vacaciones en el Hotel Bertram, una de las doncellas aparece estrangulada en el tejado. Con la ayuda de otra mujer del servicio deberá investigar el asesinato.
+· País: Reino Unido, Estados Unidos
+· Dirección: Agatha Christie, Dan Zeff, Nicolas Winding Refn, Andy Wilson, David Moore, Charlie Palmer, Edward Hall, Peter Medak.
+· Reparto: Geraldine McEwan, Julia McKenzie, Stephen Churchett, Isabella Parriss, Joanna Lumley, Martine McCutcheon, Robert Powell, Neil Stuke, Robin Soans, Liane Rudolph, Andrea Aust.</desc>
+    <category>Series, Drama, Suspense</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_6138253.jpg"/>
     <rating system="ES">
       <value>16</value>
     </rating>
+    <star-rating system="ES">
+      <value>7.9/10</value>
+    </star-rating>
   </programme>
   <programme start="20261225202100 +0100" stop="20261225220000 +0100" channel="Squirrel 2">
     <title>Los asesinatos de Midsomer T19 E1 · EL PUEBLO QUE RESUCITO ENTRE LOS MUERTOS</title>
@@ -90999,9 +91016,9 @@
     <desc>(Series,Acción) McCall ayudará a una mujer a encontrar a su marido y temerá por su anonimato cuando Delilah le pide que salga en un vídeo para las redes sociales.
 · País: Estados Unidos
 · Dirección: John David Coles, Laura Belsey.
-· Reparto: Queen Latifah, Tory Kittles, Adam Goldberg, Christian DeMarais, Lorraine Toussaint, Matthew McCurdy, Giancarlo Vidrio, Laya DeLeon Hayes, Liza Lapira.
+· Reparto: Queen Latifah, Tory Kittles, Adam Goldberg, Christian DeMarais, Lorraine Toussaint, Matthew McCurdy, Preston Edwards, Giancarlo Vidrio, Krystal Joy Brown, Laya DeLeon Hayes, Liza Lapira.
 · Guion: Richard Lindheim, Keith Eisner, Minoti Vaishnav.
-· Productora: Davis Entertainment, Martin Chase Productions, Andrew W. Marlowe, Shakim Compere, Milmar Pictures.</desc>
+· Productora: Davis Entertainment, Martin Chase Productions, John Davis, Andrew W. Marlowe, Meredith Mills-Cavalluzzo, Shakim Compere, Terri Miller, Milmar Pictures.</desc>
     <category>Series, Acción</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3962361"/>
     <rating system="ES">
@@ -91037,7 +91054,7 @@
 · Dirección: Solvan Naim.
 · Reparto: Queen Latifah, Tory Kittles, Adam Goldberg, Frank Pando, Chris Noth, Lorraine Toussaint, Marc Kudisch, David St Louis, Nicholas Jenks, Joseph Castillo-Midyett, Dior Allen, Eddie Yu, Abdul L Howard, Erica Camarano, Naya Desir-Johnson, Daren Donofrio, Liza Lapira.
 · Guion: Richard Lindheim, Andrew W. Marlowe, Terri Miller.
-· Productora: Davis Entertainment, Martin Chase Productions, John Fox, Shakim Compere.</desc>
+· Productora: Davis Entertainment, Martin Chase Productions, John Davis, John Fox, Shakim Compere.</desc>
     <category>Series, Acción</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4030616"/>
     <rating system="ES">
@@ -91055,7 +91072,7 @@
 · Dirección: Randall Zisk.
 · Reparto: Queen Latifah, Tory Kittles, Adam Goldberg, Sevan Greene, Ruth Barrie, Lorraine Toussaint, Jonathan Avigdori, Jacqueline Antaramian, Melis Aker, Arash DeMaxi, Babak Tafti, Nasser Faris, Chris Noth, Liza Lapira.
 · Guion: Eric Guggenheim, Zoe Robyn, Terri Miller.
-· Productora: Davis Entertainment, Martin Chase Productions, Meredith Mills-Cavalluzzo, CBS Studios.</desc>
+· Productora: Davis Entertainment, Martin Chase Productions, Joe Gazzam, Meredith Mills-Cavalluzzo, CBS Studios.</desc>
     <category>Series, Acción</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4030609"/>
     <rating system="ES">
@@ -91146,7 +91163,7 @@
 · Dirección: Solvan Naim.
 · Reparto: Queen Latifah, Tory Kittles, Adam Goldberg, Frank Pando, Chris Noth, Lorraine Toussaint, Marc Kudisch, David St Louis, Nicholas Jenks, Joseph Castillo-Midyett, Dior Allen, Eddie Yu, Abdul L Howard, Erica Camarano, Naya Desir-Johnson, Daren Donofrio, Liza Lapira.
 · Guion: Richard Lindheim, Andrew W. Marlowe, Terri Miller.
-· Productora: Davis Entertainment, Martin Chase Productions, John Fox, Shakim Compere.</desc>
+· Productora: Davis Entertainment, Martin Chase Productions, John Davis, John Fox, Shakim Compere.</desc>
     <category>Series, Acción</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4030616"/>
     <rating system="ES">
@@ -91164,7 +91181,7 @@
 · Dirección: Randall Zisk.
 · Reparto: Queen Latifah, Tory Kittles, Adam Goldberg, Sevan Greene, Ruth Barrie, Lorraine Toussaint, Jonathan Avigdori, Jacqueline Antaramian, Melis Aker, Arash DeMaxi, Babak Tafti, Nasser Faris, Chris Noth, Liza Lapira.
 · Guion: Eric Guggenheim, Zoe Robyn, Terri Miller.
-· Productora: Davis Entertainment, Martin Chase Productions, Meredith Mills-Cavalluzzo, CBS Studios.</desc>
+· Productora: Davis Entertainment, Martin Chase Productions, Joe Gazzam, Meredith Mills-Cavalluzzo, CBS Studios.</desc>
     <category>Series, Acción</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4030609"/>
     <rating system="ES">
@@ -91291,7 +91308,7 @@
 · Dirección: Eric Laneuville, Simon Baker.
 · Reparto: Queen Latifah, Tory Kittles, Rob Giumarra, Ira Carmichael, Jacqueline Nwabueze, Adam Goldberg.
 · Guion: Erica Shelton, Keith Eisner.
-· Productora: Davis Entertainment, Martin Chase Productions, Debra Martin Chase, CBS Studios, Joseph C Wilson, Terri Miller.</desc>
+· Productora: Davis Entertainment, Martin Chase Productions, Debra Martin Chase, CBS Studios, Mark Lynch, Joseph C Wilson.</desc>
     <category>Series, Acción</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4030617"/>
     <rating system="ES">
@@ -91397,7 +91414,7 @@
 · Dirección: Solvan Naim.
 · Reparto: Queen Latifah, Tory Kittles, Adam Goldberg, Frank Pando, Chris Noth, Lorraine Toussaint, Marc Kudisch, David St Louis, Nicholas Jenks, Joseph Castillo-Midyett, Dior Allen, Eddie Yu, Abdul L Howard, Erica Camarano, Naya Desir-Johnson, Daren Donofrio, Liza Lapira.
 · Guion: Richard Lindheim, Andrew W. Marlowe, Terri Miller.
-· Productora: Davis Entertainment, Martin Chase Productions, John Fox, Shakim Compere.</desc>
+· Productora: Davis Entertainment, Martin Chase Productions, John Davis, John Fox, Shakim Compere.</desc>
     <category>Series, Acción</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4030616"/>
     <rating system="ES">
@@ -91415,7 +91432,7 @@
 · Dirección: Randall Zisk.
 · Reparto: Queen Latifah, Tory Kittles, Adam Goldberg, Sevan Greene, Ruth Barrie, Lorraine Toussaint, Jonathan Avigdori, Jacqueline Antaramian, Melis Aker, Arash DeMaxi, Babak Tafti, Nasser Faris, Chris Noth, Liza Lapira.
 · Guion: Eric Guggenheim, Zoe Robyn, Terri Miller.
-· Productora: Davis Entertainment, Martin Chase Productions, Meredith Mills-Cavalluzzo, CBS Studios.</desc>
+· Productora: Davis Entertainment, Martin Chase Productions, Joe Gazzam, Meredith Mills-Cavalluzzo, CBS Studios.</desc>
     <category>Series, Acción</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4030609"/>
     <rating system="ES">
@@ -91561,7 +91578,7 @@
 · Dirección: Eric Laneuville, Simon Baker.
 · Reparto: Queen Latifah, Tory Kittles, Rob Giumarra, Ira Carmichael, Jacqueline Nwabueze, Adam Goldberg.
 · Guion: Erica Shelton, Keith Eisner.
-· Productora: Davis Entertainment, Martin Chase Productions, Debra Martin Chase, CBS Studios, Joseph C Wilson, Terri Miller.</desc>
+· Productora: Davis Entertainment, Martin Chase Productions, Debra Martin Chase, CBS Studios, Mark Lynch, Joseph C Wilson.</desc>
     <category>Series, Acción</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4030617"/>
     <rating system="ES">
@@ -91742,7 +91759,7 @@
     <desc>(Series,Acción) El ejército de Mel está en estado crítico cuando McCall es contratada por el fiscal del distrito para encontrar a un francotirador.
 · País: Estados Unidos
 · Dirección: Milena Govich.
-· Reparto: Queen Latifah, Bob Leszczak, Tory Kittles, Shea Buckner, Patrick Klein, Adam Goldberg, Terry Serpico, Sarah Minor, Chris Noth, Lorraine Toussaint, Victoria Lily Robertson, Christopher Harral, Ryan Love, Jessica Cummings, Noga Blum, Isabel Joy Wolk, Liza Lapira.
+· Reparto: Queen Latifah, Bob Leszczak, Tory Kittles, Shea Buckner, Patrick Klein, Adam Goldberg, Terry Serpico, Sarah Minor, Chris Noth, Lorraine Toussaint, Victoria Lily Robertson, Christopher Harral, Ryan Love, Jessica Cummings, Ryan Black, Noga Blum, Isabel Joy Wolk, Liza Lapira.
 · Guion: Joe Gazzam.
 · Productora: Davis Entertainment, Martin Chase Productions, Universal Television, Mark Lynch, CBS Studios, Milmar Pictures, Terri Miller.</desc>
     <category>Series, Acción</category>
@@ -91834,7 +91851,7 @@
 · Dirección: Eric Laneuville, Simon Baker.
 · Reparto: Queen Latifah, Tory Kittles, Rob Giumarra, Ira Carmichael, Jacqueline Nwabueze, Adam Goldberg.
 · Guion: Erica Shelton, Keith Eisner.
-· Productora: Davis Entertainment, Martin Chase Productions, Debra Martin Chase, CBS Studios, Joseph C Wilson, Terri Miller.</desc>
+· Productora: Davis Entertainment, Martin Chase Productions, Debra Martin Chase, CBS Studios, Mark Lynch, Joseph C Wilson.</desc>
     <category>Series, Acción</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4030617"/>
     <rating system="ES">
@@ -91997,7 +92014,7 @@
     <desc>(Series,Acción) El ejército de Mel está en estado crítico cuando McCall es contratada por el fiscal del distrito para encontrar a un francotirador.
 · País: Estados Unidos
 · Dirección: Milena Govich.
-· Reparto: Queen Latifah, Bob Leszczak, Tory Kittles, Shea Buckner, Patrick Klein, Adam Goldberg, Terry Serpico, Sarah Minor, Chris Noth, Lorraine Toussaint, Victoria Lily Robertson, Christopher Harral, Ryan Love, Jessica Cummings, Noga Blum, Isabel Joy Wolk, Liza Lapira.
+· Reparto: Queen Latifah, Bob Leszczak, Tory Kittles, Shea Buckner, Patrick Klein, Adam Goldberg, Terry Serpico, Sarah Minor, Chris Noth, Lorraine Toussaint, Victoria Lily Robertson, Christopher Harral, Ryan Love, Jessica Cummings, Ryan Black, Noga Blum, Isabel Joy Wolk, Liza Lapira.
 · Guion: Joe Gazzam.
 · Productora: Davis Entertainment, Martin Chase Productions, Universal Television, Mark Lynch, CBS Studios, Milmar Pictures, Terri Miller.</desc>
     <category>Series, Acción</category>
@@ -92164,7 +92181,7 @@
 · Dirección: Neema Barnette.
 · Reparto: Queen Latifah, Tory Kittles, Kyle Rodriguez, Adam Goldberg, Tyler Weaks, Erik Potempa, Chris Noth, Lorraine Toussaint, Peter Jay Fernandez, Lliam Nixon Cesar, Manny Galan, Tara Anika Nicolas, Nick Rehberger, Logan J. Alarcon-Poucel, Alyssa Bresnahan, Ebony Blake, Liza Lapira.
 · Guion: Richard Lindheim, Erica Shelton.
-· Productora: Davis Entertainment, Martin Chase Productions, Queen Latifah, Shakim Compere, CBS Studios, Flavor Unit TV, Terri Miller.</desc>
+· Productora: Davis Entertainment, Martin Chase Productions, Queen Latifah, John Fox, Shakim Compere, CBS Studios, Flavor Unit TV, Terri Miller.</desc>
     <category>Series, Acción</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4037830"/>
     <rating system="ES">
@@ -94400,7 +94417,7 @@
   </programme>
   <programme start="20261225011200 +0100" stop="20261225020500 +0100" channel="SciFi HD">
     <title>Warehouse 13 T3 E8 · El piso 40</title>
-    <sub-title>2011 | ⑦ | ★5.8/10</sub-title>
+    <sub-title>2011 | ⑦ | ★6.0/10</sub-title>
     <desc>(Series,Ciencia ficción) Sally Stukowski y su compañero atacan the Regentsy usan un artefacto para atraparlos en un edificio.
 · País: Estados Unidos
 · Dirección: Chris Fisher, Jane Espenson, D. Brent Mote.
@@ -94413,7 +94430,7 @@
       <value>7</value>
     </rating>
     <star-rating system="ES">
-      <value>5.8/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261225020500 +0100" stop="20261225025100 +0100" channel="SciFi HD">
@@ -95373,7 +95390,7 @@
   </programme>
   <programme start="20261227063200 +0100" stop="20261227071400 +0100" channel="SciFi HD">
     <title>Warehouse 13 T3 E8 · El piso 40</title>
-    <sub-title>2011 | ⑦ | ★5.8/10</sub-title>
+    <sub-title>2011 | ⑦ | ★6.0/10</sub-title>
     <desc>(Series,Ciencia ficción) Sally Stukowski y su compañero atacan the Regentsy usan un artefacto para atraparlos en un edificio.
 · País: Estados Unidos
 · Dirección: Chris Fisher, Jane Espenson, D. Brent Mote.
@@ -95386,7 +95403,7 @@
       <value>7</value>
     </rating>
     <star-rating system="ES">
-      <value>5.8/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261227071400 +0100" stop="20261227080000 +0100" channel="SciFi HD">
@@ -96806,7 +96823,7 @@
   </programme>
   <programme start="20261230113400 +0100" stop="20261230121800 +0100" channel="SciFi HD">
     <title>Warehouse 13 T4 E12 · Parques y rehabilitacion</title>
-    <sub-title>2012 | ⑦ | ★5.8/10</sub-title>
+    <sub-title>2012 | ⑦ | ★6.0/10</sub-title>
     <desc>(Series,Ciencia ficción) Pete y Claudia viajan a Oregón para investigar una serie de accidentes relacionados con un terremoto que ocurren en un parque nacional.
 · País: Estados Unidos
 · Dirección: Chris Fisher, Jane Espenson, D. Brent Mote.
@@ -96819,7 +96836,7 @@
       <value>7</value>
     </rating>
     <star-rating system="ES">
-      <value>5.8/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261230121800 +0100" stop="20261230130100 +0100" channel="SciFi HD">
@@ -101446,7 +101463,6 @@
 · Música: Jay Ferguson.
 · Productora: CBS Television Studios.</desc>
     <category>Series, Acción</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1472418"/>
     <rating system="ES">
       <value>12</value>
     </rating>
@@ -101465,7 +101481,6 @@
 · Música: Jay Ferguson.
 · Productora: CBS Television Studios, Belisarius Productions, Shane Brennan Productions.</desc>
     <category>Series, Acción</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1606815"/>
     <rating system="ES">
       <value>12</value>
     </rating>
@@ -101483,7 +101498,6 @@
 · Música: Jay Ferguson.
 · Productora: CBS Television Studios.</desc>
     <category>Series, Acción</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1852382"/>
     <rating system="ES">
       <value>12</value>
     </rating>
@@ -101519,7 +101533,6 @@
 · Guion: Corey Miller, Sunil Nayar, Steven Maeda.
 · Productora: Doreen Blauschild, Jerry Bruckheimer Television, Don Tardino, Alliance Atlantis Productions, Jerry Bruckheimer, Gina Lamar.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP472411"/>
     <rating system="ES">
       <value>12</value>
     </rating>
@@ -102311,7 +102324,7 @@
 · Música: Keith Power (I).
 · Productora: Lionsgate, Peter Tassler, Michael Clear, CBS Television Studios.</desc>
     <category>Series, Acción</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1454525"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1482428"/>
     <rating system="ES">
       <value>12</value>
     </rating>
@@ -102330,7 +102343,7 @@
 · Música: Keith Power (I).
 · Productora: Lionsgate, 101st Street Television, Lions Gate Films, Atomic Monster, CBS Television Studios.</desc>
     <category>Series, Acción</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1454525"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1482429"/>
     <rating system="ES">
       <value>12</value>
     </rating>
@@ -102468,7 +102481,7 @@
 · Guion: Sean O'Reilly.
 · Productora: John Dove, Roberto Orci, Craig Cannold, CBS Productions, Kurtzman Orci Paper Products, 101st Street Productions.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1444824"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1482423"/>
     <rating system="ES">
       <value>12</value>
     </rating>
@@ -102486,7 +102499,7 @@
 · Guion: Sean O'Reilly, Eric Guggenheim.
 · Productora: Eagle Egilsson, CBS Television Studios, CBS Productions, Kurtzman Orci Paper Products, 101st Street Productions.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1444824"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1482424"/>
     <rating system="ES">
       <value>12</value>
     </rating>
@@ -102504,7 +102517,7 @@
 · Guion: David Wolkove, Sean O'Reilly, Matt JL Wheeler.
 · Productora: 101st Street Television, John Dove, K/O Paper Products, CBS Productions, Kurtzman Orci Paper Products, 101st Street Productions.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1444824"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1482425"/>
     <rating system="ES">
       <value>12</value>
     </rating>
@@ -102522,7 +102535,7 @@
 · Guion: Matt JL Wheeler, David Wolkove, Sean O'Reilly.
 · Productora: Craig Cannold, Larry Goldstein, CBS Productions, Kurtzman Orci Paper Products, 101st Street Productions.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1444824"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1491597"/>
     <rating system="ES">
       <value>12</value>
     </rating>
@@ -102540,7 +102553,7 @@
 · Guion: Sean O'Reilly, Liz Alper, Ally Seibert.
 · Productora: Roberto Orci, Craig Cannold, Larry Goldstein, CBS Productions, Kurtzman Orci Paper Products, 101st Street Productions.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1444824"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1491598"/>
     <rating system="ES">
       <value>12</value>
     </rating>
@@ -102558,7 +102571,7 @@
 · Guion: David Wolkove, Sean O'Reilly, Matt JL Wheeler.
 · Productora: John Dove, Craig Cannold, Larry Goldstein, CBS Productions, Kurtzman Orci Paper Products, 101st Street Productions.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1444824"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1501465"/>
     <rating system="ES">
       <value>12</value>
     </rating>
@@ -102576,7 +102589,7 @@
 · Guion: Ashley Dizon, Rob Hanning, Sean O'Reilly.
 · Productora: K/O Paper Products, 101st Street Television, John Dove, CBS Productions, Kurtzman Orci Paper Products, 101st Street Productions.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1444824"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP1501466"/>
     <rating system="ES">
       <value>12</value>
     </rating>
@@ -102594,7 +102607,7 @@
 · Guion: Sam Humphrey, Anthony E. Zuiker, Adam Targum.
 · Productora: Jerry Bruckheimer Television, Clayton Entertainment, CBS Productions, Alliance Atlantis Communications, Vikki Williams, Gary Sinise.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP586750"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MENERGYP622209"/>
     <rating system="ES">
       <value>12</value>
     </rating>
@@ -112603,7 +112616,7 @@
   </programme>
   <programme start="20261229081500 +0100" stop="20261229090000 +0100" channel="Veo7">
     <title>Sin rastro T4 E8 · Un día inolvidable</title>
-    <sub-title>2005 | ⑫ | ★6.2/10</sub-title>
+    <sub-title>2005 | ⑫ | ★6.4/10</sub-title>
     <desc>(Series,Thriller) La búsqueda del niño desaparecido se sigue desde el punto de vista de los angustiados padres.
 · País: Estados Unidos
 · Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Roselyn Sánchez, Poppy Montgomery, Enrique Murciano.</desc>
@@ -112613,7 +112626,7 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261229090000 +0100" stop="20261229094500 +0100" channel="Veo7">
@@ -113010,7 +113023,7 @@
   </programme>
   <programme start="20261230033000 +0100" stop="20261230041500 +0100" channel="Veo7">
     <title>Sin rastro T4 E8 · Un día inolvidable</title>
-    <sub-title>2005 | ⑫ | ★6.2/10</sub-title>
+    <sub-title>2005 | ⑫ | ★6.4/10</sub-title>
     <desc>(Series,Thriller) La búsqueda del niño desaparecido se sigue desde el punto de vista de los angustiados padres.
 · País: Estados Unidos
 · Reparto: Anthony LaPaglia, Marianne Jean-Baptiste, Eric Close, Roselyn Sánchez, Poppy Montgomery, Enrique Murciano.</desc>
@@ -113020,7 +113033,7 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261230041500 +0100" stop="20261230051500 +0100" channel="Veo7">
@@ -120142,7 +120155,7 @@
   </programme>
   <programme start="20261224190000 +0100" stop="20261224210000 +0100" channel="DAZN LaLiga HD">
     <title>LALIGA EA SPORTS T26/27 · Jornada 23: Barcelona - Atlético de Madrid</title>
-    <sub-title>2026 | TP | ★8.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -120150,9 +120163,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>8.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261224210000 +0100" stop="20261224223000 +0100" channel="DAZN LaLiga HD">
     <title>Maradona: The Fall</title>
@@ -120372,7 +120382,7 @@
   </programme>
   <programme start="20261225223000 +0100" stop="20261226003000 +0100" channel="DAZN LaLiga HD">
     <title>LALIGA EA SPORTS T26/27 · Jornada 23: Barcelona - Atlético de Madrid</title>
-    <sub-title>2026 | TP | ★8.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -120380,9 +120390,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>8.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261226003000 +0100" stop="20261226004500 +0100" channel="DAZN LaLiga HD">
     <title>Resúmenes DAZN LaLiga EA Sports T26/27 · Jornada 17: Barcelona - Real Sociedad</title>
@@ -120681,7 +120688,7 @@
   </programme>
   <programme start="20261227140000 +0100" stop="20261227143000 +0100" channel="DAZN LaLiga HD">
     <title>Fase de grupos: Real Madrid - Borussia Dortmund T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
@@ -120689,6 +120696,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>8.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261227143000 +0100" stop="20261227150000 +0100" channel="DAZN LaLiga HD">
     <title>Premier Corner by Guiness 0,0: Pedrito T2026 · Pedro Rodríguez, la grandeza no entiende de escenarios</title>
@@ -120848,7 +120858,6 @@
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526555"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -123077,7 +123086,7 @@
   </programme>
   <programme start="20261227132900 +0100" stop="20261227140500 +0100" channel="M+ LaLiga HD">
     <title>DIRECTO Fase de grupos: Real Madrid - Borussia Dortmund T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
@@ -123085,6 +123094,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>8.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261227140500 +0100" stop="20261227143000 +0100" channel="M+ LaLiga HD">
     <title>Informe Robinson T7 · De Conchi Amancio a Conchi Maradona</title>
@@ -123208,7 +123220,6 @@
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526555"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -125487,7 +125498,7 @@
   </programme>
   <programme start="20261226205000 +0100" stop="20261226230000 +0100" channel="M+ Liga de Campeones HD">
     <title>DIRECTO Jornada 17: Newcastle - Manchester City T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los "citizens" visitan el St James' Park con el objetivo de no descolgarse de la pelea por el título de Premier League.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -125496,7 +125507,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261226230000 +0100" stop="20261227005000 +0100" channel="M+ Liga de Campeones HD">
@@ -125687,7 +125698,7 @@
   </programme>
   <programme start="20261227191000 +0100" stop="20261227211000 +0100" channel="M+ Liga de Campeones HD">
     <title>Jornada 17: Newcastle - Manchester City T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los "citizens" visitan el St James' Park con el objetivo de no descolgarse de la pelea por el título de Premier League.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -125696,7 +125707,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261227211000 +0100" stop="20261227221000 +0100" channel="M+ Liga de Campeones HD">
@@ -125728,7 +125739,7 @@
   </programme>
   <programme start="20261227231000 +0100" stop="20261228011000 +0100" channel="M+ Liga de Campeones HD">
     <title>Jornada 17: Newcastle - Manchester City T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los "citizens" visitan el St James' Park con el objetivo de no descolgarse de la pelea por el título de Premier League.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -125737,7 +125748,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261228011000 +0100" stop="20261228013000 +0100" channel="M+ Liga de Campeones HD">
@@ -126784,7 +126795,7 @@
   </programme>
   <programme start="20261224174500 +0100" stop="20261224200500 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 1: Unionistas - Lugo</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -126792,9 +126803,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261224200500 +0100" stop="20261224210500 +0100" channel="Primera Federación">
     <title>El fútbol de Primera T26/27 · Programa 17</title>
@@ -128966,16 +128974,13 @@
   </programme>
   <programme start="20261224190500 +0100" stop="20261224211000 +0100" channel="DAZN F1 HD">
     <title>Mundial F1 - GP de Las Vegas T2026 · Carrera</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4516459"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261224211000 +0100" stop="20261224231500 +0100" channel="DAZN F1 HD">
     <title>Mundial F1 - GP de Barcelona. Catalunya T2026 · Carrera</title>
@@ -129827,16 +129832,13 @@
   </programme>
   <programme start="20261229214000 +0100" stop="20261229234500 +0100" channel="DAZN F1 HD">
     <title>Mundial F1 - GP de Las Vegas T2026 · Carrera</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4516459"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261229234500 +0100" stop="20261230001000 +0100" channel="DAZN F1 HD">
     <title>Código F1 T2026 · Las Vegas</title>
@@ -130461,7 +130463,7 @@
   </programme>
   <programme start="20261226205000 +0100" stop="20261226225600 +0100" channel="DAZN 1 HD">
     <title>DIRECTO Jornada 17: Newcastle - Manchester City T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los "citizens" visitan el St James' Park con el objetivo de no descolgarse de la pelea por el título de Premier League.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -130470,7 +130472,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261226225600 +0100" stop="20261226232000 +0100" channel="DAZN 1 HD">
@@ -130530,7 +130532,7 @@
   </programme>
   <programme start="20261227125600 +0100" stop="20261227145000 +0100" channel="DAZN 1 HD">
     <title>Jornada 17: Newcastle - Manchester City T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los "citizens" visitan el St James' Park con el objetivo de no descolgarse de la pelea por el título de Premier League.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -130539,7 +130541,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261227145000 +0100" stop="20261227165600 +0100" channel="DAZN 1 HD">
@@ -130631,7 +130633,7 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261228130000 +0100" stop="20261228135900 +0100" channel="DAZN 1 HD">
-    <title>MotoGP - GP de Australia T2025 · Grand Prix of Australia - Race</title>
+    <title>MotoGP - GP de Australia T2025 · Carrera Moto3</title>
     <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Motociclismo) La temporada apura sus últimos sorbos. El circuito de Phillip Island alberga el GP de Australia, uno de los de mayor tradición en el Mundial de motociclismo. Marc Márquez ya es campeón, pero la emoción de las carreras sigue viva en todas las cilindradas.
 · País: Australia</desc>
@@ -130645,7 +130647,7 @@
     </star-rating>
   </programme>
   <programme start="20261228135900 +0100" stop="20261228145600 +0100" channel="DAZN 1 HD">
-    <title>MotoGP - GP de Australia T2025 · Australian Grand Prix - Race</title>
+    <title>MotoGP - GP de Australia T2025 · Carrera Moto2</title>
     <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Motociclismo) La temporada apura sus últimos sorbos. El circuito de Phillip Island alberga el GP de Australia, uno de los de mayor tradición en el Mundial de motociclismo. Marc Márquez ya es campeón, pero la emoción de las carreras sigue viva en todas las cilindradas.
 · País: Australia</desc>
@@ -130836,7 +130838,7 @@
   </programme>
   <programme start="20261229182000 +0100" stop="20261229202000 +0100" channel="DAZN 1 HD">
     <title>Jornada 17: Newcastle - Manchester City T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los "citizens" visitan el St James' Park con el objetivo de no descolgarse de la pelea por el título de Premier League.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -130845,7 +130847,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261229202000 +0100" stop="20261229210500 +0100" channel="DAZN 1 HD">
@@ -131746,16 +131748,13 @@
   </programme>
   <programme start="20261224170700 +0100" stop="20261224200500 +0100" channel="M+ Golf HD">
     <title>LPGA Tour T2026 · US Women's Open. Jornada 4</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Cinco españolas se dan cita en el segundo grande de la temporada, el US Womens Open, que visita por primera vez Riviera Country Club. Un escenario icónico para recibir a las mejores golfistas dle mundo.</desc>
     <category>Deportes, Golf</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4477895"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261224200500 +0100" stop="20261224203000 +0100" channel="M+ Golf HD">
     <title>Sueños de Golf T2026 · 108 hoyos al límite</title>
@@ -138869,7 +138868,7 @@
   </programme>
   <programme start="20261224172000 +0100" stop="20261224182000 +0100" channel="Teledeporte">
     <title>Resúmenes Mundial T1 · Cuartos de final: España - Bélgica</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -138877,13 +138876,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261224182000 +0100" stop="20261224192000 +0100" channel="Teledeporte">
     <title>Resúmenes Mundial T1 · Semifinales: Francia - España</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -138891,13 +138887,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261224192000 +0100" stop="20261224202000 +0100" channel="Teledeporte">
     <title>Resúmenes Mundial T1 · Semifinales: Inglaterra - Argentina</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -138905,13 +138898,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.6/10</value>
-    </star-rating>
   </programme>
   <programme start="20261224202000 +0100" stop="20261224212000 +0100" channel="Teledeporte">
     <title>Resúmenes Mundial T1 · Tercer y cuarto puesto: Francia - Inglaterra</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -138919,9 +138909,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261224212000 +0100" stop="20261225000000 +0100" channel="Teledeporte">
     <title>Mundial 2026 T2026 · Final: España - Argentina</title>
@@ -139393,6 +139380,7 @@
     <desc>(Deportes,Ciclismo) La Vuelta a España Femenina reúne a la élite del ciclismo mundial en una carrera por etapas exigente y variada. Montaña decisiva, finales explosivos y lucha constante por la general convierten la ronda española en una cita clave.
 · País: España</desc>
     <category>Deportes, Ciclismo</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTDEPP4295842"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -139428,7 +139416,7 @@
   </programme>
   <programme start="20261226201000 +0100" stop="20261226201500 +0100" channel="Teledeporte">
     <title>Resúmenes UEFA Champions League T26/27 · Borussia Dortmund - Villarreal</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) La Champions League corona cada año al rey del fútbol continental. Este espacio repasa lo ocurrido en los partidos de la máxima competición de clubes del planeta.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTDEPP4398127"/>
@@ -139436,7 +139424,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261226201500 +0100" stop="20261226202000 +0100" channel="Teledeporte">
@@ -139561,7 +139549,7 @@
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) La Champions League corona cada año al rey del fútbol continental. Este espacio repasa lo ocurrido en los partidos de la máxima competición de clubes del planeta.</desc>
     <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTDEPP4397248"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTDEPP4426878"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -139807,7 +139795,7 @@
     <desc>(Deportes,Programa deportes) Sabah.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTDEPP4397248"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTDEPP4491405"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -139818,7 +139806,7 @@
     <desc>(Deportes,Programa deportes) Manchester City.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTDEPP4397248"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTDEPP4491407"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -139862,7 +139850,7 @@
     <desc>(Deportes,Programa deportes) Slavia Praga.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTDEPP4397248"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTDEPP4491409"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -139873,6 +139861,7 @@
     <desc>(Deportes,Programa deportes) Paco Grande conduce este espacio que profundiza en el archivo documental de Televisión Española. La historia del deporte ilustrada con las imágenes de la época.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTDEPP4491411"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -139883,7 +139872,7 @@
     <desc>(Deportes,Patinaje artístico) La cita con la elegancia, la precisión y la habilidad en los Juegos Olímpicos de Invierno. Milán acoge la competición del 6 al 19 de febrero. Los deportistas pelean por cinco medallas de oro en las diferentes disciplinas: individual, parejas y danza.
 · País: Italia</desc>
     <category>Deportes, Patinaje artístico</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTDEPP4229446"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTDEPP4229464"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -139897,7 +139886,7 @@
     <desc>(Deportes,Esquí de fondo) La modalidad más antigua del esquí se mantiene como una de las citas imprescindibles del programa olímpico. Las competiciones se desarrollan en Tesero, en la región del Val di Fiemme, y, por primera vez, hombres y mujeres compiten en mismas distancias.
 · País: Italia</desc>
     <category>Deportes, Esquí de fondo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTDEPP4229476"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTDEPP4229488"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -144308,16 +144297,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261224151100 +0100" stop="20261224151500 +0100" channel="Onetoro">
-    <title>El sorteo. Aprende a ver toros</title>
-    <sub-title>⑯</sub-title>
-    <desc>Rafael González Amigo nos enseña que es un sorteo y los entresijos del mismo.</desc>
-    <icon src="https://epg.onetoro.tv/AVT_generica_200x296.jpg"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261224151500 +0100" stop="20261224151700 +0100" channel="Onetoro">
+  <programme start="20261224151100 +0100" stop="20261224151400 +0100" channel="Onetoro">
     <title>La categoría de las plazas. Aprende a ver toros</title>
     <sub-title>⑯</sub-title>
     <desc>Sixto Naranjo nos explica las distintas categorías de plazas de toros y sus características.</desc>
@@ -144326,34 +144306,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261224151700 +0100" stop="20261224151900 +0100" channel="Onetoro">
-    <title>La devolución de un toro. Aprende a ver toros</title>
-    <sub-title>⑯</sub-title>
-    <desc>Javier Horcajada nos enseña los aspectos más importantes sobre la devolución de un toro en la plaza.</desc>
-    <icon src="https://epg.onetoro.tv/AVT_generica_200x296.jpg"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261224151900 +0100" stop="20261224152100 +0100" channel="Onetoro">
-    <title>La alternativa. Aprende a ver toros</title>
-    <sub-title>⑯</sub-title>
-    <desc>Aprendemos con Gonzalo Bienvenida todo sobre la alternativa.</desc>
-    <icon src="https://epg.onetoro.tv/AVT_generica_200x296.jpg"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261224152100 +0100" stop="20261224152300 +0100" channel="Onetoro">
-    <title>La devolución de un toro. Aprende a ver toros</title>
-    <sub-title>⑯</sub-title>
-    <desc>Javier Horcajada nos enseña los aspectos más importantes sobre la devolución de un toro en la plaza.</desc>
-    <icon src="https://epg.onetoro.tv/AVT_generica_200x296.jpg"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261224152300 +0100" stop="20261224161900 +0100" channel="Onetoro">
+  <programme start="20261224151400 +0100" stop="20261224161000 +0100" channel="Onetoro">
     <title>Conexión Dax (16/08/2025)</title>
     <sub-title>⑯</sub-title>
     <desc>Tercer día de la Feria de Dax 2025 en el que se lidiaron toros de Juan Pedro Domecq para Juan Ortega, Roca Rey y Tristán Barroso.</desc>
@@ -144362,21 +144315,11 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261224161900 +0100" stop="20261224162400 +0100" channel="Onetoro">
-    <title>Sonidos de la Tarde. López Chaves</title>
+  <programme start="20261224161000 +0100" stop="20261224170000 +0100" channel="Onetoro">
+    <title>A la Cara. Especial Roca Rey y Morante</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
-    <icon src="https://epg.onetoro.tv/ep3_sonidos_200.jpg"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261224162400 +0100" stop="20261224170000 +0100" channel="Onetoro">
-    <title>Lo Bravo. Saul Jiménez Fortes.</title>
-    <sub-title>⑯</sub-title>
-    <desc>(Toros) Conocemos a Saúl Jiménez Fortes, su historia y sus adversidades.</desc>
-    <category>Toros</category>
-    <icon src="https://vod.onetoro.tv/EPG/Fortes.jpeg"/>
+    <icon src="https://epg.onetoro.tv/especial_rocarey_200.jpg"/>
     <rating system="ES">
       <value>16</value>
     </rating>
@@ -144399,17 +144342,16 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261224203200 +0100" stop="20261224214100 +0100" channel="Onetoro">
-    <title>A Toro Pasado. Frascuelo, el último romántico</title>
+  <programme start="20261224203200 +0100" stop="20261224212400 +0100" channel="Onetoro">
+    <title>A la Cara. Especial Roca Rey y Morante</title>
     <sub-title>⑯</sub-title>
-    <desc>(Toros) FRASCUELO, EL ÚLTIMO ROMÁNTICO Esta semana en «A Toro Pasado» viajamos al 22 de agosto de 1999 para revivir una corrida del verano de Madrid en la que Frascuelo alcanzó el sueño de su vida al abrir la puerta grande a los 50 años de edad y 25 de alternativa. El veterano maestro, santo y seña del toreo castizo, cuajó a un serio lote de El Cura Valverde. Completaron el cartel Mariano Jiménez y Juan de Félix. En la __ edición de «A Toro Pasado», Javier F. Mardomingo contará con la presencia del maestro Frascuelo y el aficionado Mariano Hernández. Junto a ellos, recordaremos algunos de los momentos más destacados del paso por Madrid del querido torero que logró conquistar el corazón de todos lo aficionados de Las Ventas.</desc>
-    <category>Toros</category>
-    <icon src="https://vod.onetoro.tv/EPG/VOD_A_TORO_PASADO_200x296.jpeg"/>
+    <desc>... sin detalles</desc>
+    <icon src="https://epg.onetoro.tv/especial_rocarey_200.jpg"/>
     <rating system="ES">
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261224214100 +0100" stop="20261224220400 +0100" channel="Onetoro">
+  <programme start="20261224212400 +0100" stop="20261224214700 +0100" channel="Onetoro">
     <title>Después de la Saudade</title>
     <sub-title>⑯</sub-title>
     <desc>Después de la Saudade' es un retrato íntimo de Manolo Dos Santos entre México y Portugal.</desc>
@@ -144418,7 +144360,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261224220400 +0100" stop="20261224223900 +0100" channel="Onetoro">
+  <programme start="20261224214700 +0100" stop="20261224222200 +0100" channel="Onetoro">
     <title>Redifusión Previa Feria de Santander (24072026)</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
@@ -144427,7 +144369,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261224223900 +0100" stop="20261225013700 +0100" channel="Onetoro">
+  <programme start="20261224222200 +0100" stop="20261225012000 +0100" channel="Onetoro">
     <title>Redifusión Feria de Santander (24072026)</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
@@ -144436,7 +144378,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225013700 +0100" stop="20261225023300 +0100" channel="Onetoro">
+  <programme start="20261225012000 +0100" stop="20261225021600 +0100" channel="Onetoro">
     <title>Conexión Dax (16/08/2025)</title>
     <sub-title>⑯</sub-title>
     <desc>Tercer día de la Feria de Dax 2025 en el que se lidiaron toros de Juan Pedro Domecq para Juan Ortega, Roca Rey y Tristán Barroso.</desc>
@@ -144445,7 +144387,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225023300 +0100" stop="20261225031400 +0100" channel="Onetoro">
+  <programme start="20261225021600 +0100" stop="20261225025700 +0100" channel="Onetoro">
     <title>Lo Bravo. Saul Jiménez Fortes.</title>
     <sub-title>⑯</sub-title>
     <desc>(Toros) Conocemos a Saúl Jiménez Fortes, su historia y sus adversidades.</desc>
@@ -144455,7 +144397,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225031400 +0100" stop="20261225032000 +0100" channel="Onetoro">
+  <programme start="20261225025700 +0100" stop="20261225030300 +0100" channel="Onetoro">
     <title>El mayoral. Aprende a ver toros</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
@@ -144464,7 +144406,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225032000 +0100" stop="20261225032400 +0100" channel="Onetoro">
+  <programme start="20261225030300 +0100" stop="20261225030800 +0100" channel="Onetoro">
     <title>Tentadero de hembras. Aprende a ver toros</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
@@ -144473,7 +144415,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225032400 +0100" stop="20261225032700 +0100" channel="Onetoro">
+  <programme start="20261225030800 +0100" stop="20261225031000 +0100" channel="Onetoro">
     <title>El desembarque. Aprende a ver toros</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
@@ -144482,7 +144424,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225032700 +0100" stop="20261225062500 +0100" channel="Onetoro">
+  <programme start="20261225031000 +0100" stop="20261225060800 +0100" channel="Onetoro">
     <title>Redifusión Feria de Santander (24072026)</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
@@ -144491,11 +144433,11 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225062500 +0100" stop="20261225070000 +0100" channel="Onetoro">
-    <title>El Milagro de Acho</title>
+  <programme start="20261225060800 +0100" stop="20261225070000 +0100" channel="Onetoro">
+    <title>A la Cara. Especial Roca Rey y Morante</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
-    <icon src="https://epg.onetoro.tv/feria_milagro_200.jpg"/>
+    <icon src="https://epg.onetoro.tv/especial_rocarey_200.jpg"/>
     <rating system="ES">
       <value>16</value>
     </rating>
@@ -144510,7 +144452,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225084100 +0100" stop="20261225090300 +0100" channel="Onetoro">
+  <programme start="20261225084100 +0100" stop="20261225090500 +0100" channel="Onetoro">
     <title>Sonidos de la Tarde. López Chaves</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
@@ -144519,7 +144461,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225090300 +0100" stop="20261225090600 +0100" channel="Onetoro">
+  <programme start="20261225090500 +0100" stop="20261225090800 +0100" channel="Onetoro">
     <title>La alimentación. Aprende a ver toros</title>
     <sub-title>⑯</sub-title>
     <desc>Miguel Ángel Sánchez 'Curro', mayoral de “Pedraza de Yeltes” nos explica en qué consiste la alimentación de un toro bravo.</desc>
@@ -144528,7 +144470,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225090600 +0100" stop="20261225090900 +0100" channel="Onetoro">
+  <programme start="20261225090800 +0100" stop="20261225091000 +0100" channel="Onetoro">
     <title>El saneamiento. Aprende a ver toros</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
@@ -144537,7 +144479,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225090900 +0100" stop="20261225091100 +0100" channel="Onetoro">
+  <programme start="20261225091000 +0100" stop="20261225091300 +0100" channel="Onetoro">
     <title>Apartar una corrida. Aprende a ver toros</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
@@ -144546,7 +144488,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225091100 +0100" stop="20261225091300 +0100" channel="Onetoro">
+  <programme start="20261225091300 +0100" stop="20261225091500 +0100" channel="Onetoro">
     <title>Los hierros. Aprende a ver toros</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
@@ -144555,7 +144497,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225091300 +0100" stop="20261225091700 +0100" channel="Onetoro">
+  <programme start="20261225091500 +0100" stop="20261225091900 +0100" channel="Onetoro">
     <title>El herradero. Aprende a ver toros</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
@@ -144564,7 +144506,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225091700 +0100" stop="20261225092200 +0100" channel="Onetoro">
+  <programme start="20261225091900 +0100" stop="20261225092400 +0100" channel="Onetoro">
     <title>El mayoral. Aprende a ver toros</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
@@ -144573,7 +144515,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225092200 +0100" stop="20261225092700 +0100" channel="Onetoro">
+  <programme start="20261225092400 +0100" stop="20261225092900 +0100" channel="Onetoro">
     <title>Tentadero de hembras. Aprende a ver toros</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
@@ -144582,7 +144524,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225092700 +0100" stop="20261225092900 +0100" channel="Onetoro">
+  <programme start="20261225092900 +0100" stop="20261225093100 +0100" channel="Onetoro">
     <title>El desembarque. Aprende a ver toros</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
@@ -144591,7 +144533,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225092900 +0100" stop="20261225095600 +0100" channel="Onetoro">
+  <programme start="20261225093100 +0100" stop="20261225100000 +0100" channel="Onetoro">
     <title>Pasión por la caza. Manuel Escribano</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
@@ -144600,16 +144542,16 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225095600 +0100" stop="20261225095800 +0100" channel="Onetoro">
-    <title>Sonidos de la Tarde. Manzanares, Talavante y Luque</title>
+  <programme start="20261225100000 +0100" stop="20261225104900 +0100" channel="Onetoro">
+    <title>A la Cara. Especial Roca Rey y Morante</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
-    <icon src="https://epg.onetoro.tv/sonido_manza_200.jpg"/>
+    <icon src="https://epg.onetoro.tv/especial_rocarey_200.jpg"/>
     <rating system="ES">
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225095800 +0100" stop="20261225100100 +0100" channel="Onetoro">
+  <programme start="20261225104900 +0100" stop="20261225105200 +0100" channel="Onetoro">
     <title>La colocación de la espada. Aprende a ver toros</title>
     <sub-title>⑯</sub-title>
     <desc>Uceda Leal nos enseña la colocación que debe tener la espada.</desc>
@@ -144618,7 +144560,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225100200 +0100" stop="20261225100600 +0100" channel="Onetoro">
+  <programme start="20261225105300 +0100" stop="20261225105700 +0100" channel="Onetoro">
     <title>Los pañuelos de la presidencia. Aprende a ver toros</title>
     <sub-title>⑯</sub-title>
     <desc>José María Costales nos habla de los distintos pañuelos que hay y de la función de cada uno de ellos.</desc>
@@ -144627,7 +144569,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225100600 +0100" stop="20261225100900 +0100" channel="Onetoro">
+  <programme start="20261225105700 +0100" stop="20261225110000 +0100" channel="Onetoro">
     <title>Diferencia entre bernadinas y manoletinas. Aprende a ver toros</title>
     <sub-title>⑯</sub-title>
     <desc>Alejandro Chicharro nos enseña la diferencia que hay entre bernardinas y manoletinas y cómo se llevan a cabo.</desc>
@@ -144636,7 +144578,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225100900 +0100" stop="20261225101100 +0100" channel="Onetoro">
+  <programme start="20261225110000 +0100" stop="20261225110200 +0100" channel="Onetoro">
     <title>Diferencia entre estatuarios y ayudados por alto. Aprende a ver toros</title>
     <sub-title>⑯</sub-title>
     <desc>Pepe Luis Cirugeda nos muestra la diferencia entre estatuarios y ayudados por alto.</desc>
@@ -144645,7 +144587,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225101100 +0100" stop="20261225101400 +0100" channel="Onetoro">
+  <programme start="20261225110200 +0100" stop="20261225110600 +0100" channel="Onetoro">
     <title>Diferencia entre trincherilla y trincherazo. Aprende a ver toros</title>
     <sub-title>⑯</sub-title>
     <desc>Aprendemos con Guillermo García Pulido la diferencia entre trincherilla y trincherazo.</desc>
@@ -144654,7 +144596,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225101400 +0100" stop="20261225101900 +0100" channel="Onetoro">
+  <programme start="20261225110600 +0100" stop="20261225111000 +0100" channel="Onetoro">
     <title>Tipos de pares de banderillas. Aprende a ver toros</title>
     <sub-title>⑯</sub-title>
     <desc>Juan Carlos Rey y Raúl Ruíz “Cachorro” nos enseñan los tipos de pares de banderillas que hay.</desc>
@@ -144663,7 +144605,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225101900 +0100" stop="20261225102200 +0100" channel="Onetoro">
+  <programme start="20261225111000 +0100" stop="20261225111300 +0100" channel="Onetoro">
     <title>Sonidos de la Tarde. Pablo Hermoso de Mendoza</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
@@ -144672,7 +144614,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225102200 +0100" stop="20261225102400 +0100" channel="Onetoro">
+  <programme start="20261225111300 +0100" stop="20261225111500 +0100" channel="Onetoro">
     <title>Ane Arraiza.Cuadrillas</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
@@ -144681,7 +144623,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225102400 +0100" stop="20261225102700 +0100" channel="Onetoro">
+  <programme start="20261225111500 +0100" stop="20261225111800 +0100" channel="Onetoro">
     <title>Aprendiz 6. El torilero. Aprende con Daiki</title>
     <sub-title>⑯</sub-title>
     <desc>El Sensei Domingo le encarga a Daiki averiguar un nuevo concepto taurino.</desc>
@@ -144690,7 +144632,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225102700 +0100" stop="20261225102900 +0100" channel="Onetoro">
+  <programme start="20261225111800 +0100" stop="20261225112000 +0100" channel="Onetoro">
     <title>6. Erika y Victoria Federica. Estar al Quite</title>
     <sub-title>⑯</sub-title>
     <desc>Última tarde en la feria de San Isidro, Erika entrevista a los asistentes sobre los toreros, sus curiosidades y frases típicas del toreo.</desc>
@@ -144699,7 +144641,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225102900 +0100" stop="20261225103200 +0100" channel="Onetoro">
+  <programme start="20261225112000 +0100" stop="20261225112300 +0100" channel="Onetoro">
     <title>La extensión de la obra social de la Maestranza. Historias del Toreo</title>
     <sub-title>⑯</sub-title>
     <desc>A parte de sufragar íntegramente los costes de la escuela taurina de Sevilla y su labor editorial, Acevedo nos cuenta la extensión de labores y colecciones que se encuentran en esta biblioteca.</desc>
@@ -144708,7 +144650,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225103200 +0100" stop="20261225103400 +0100" channel="Onetoro">
+  <programme start="20261225112300 +0100" stop="20261225112600 +0100" channel="Onetoro">
     <title>Taberna de Antonio Sánchez. Historias del Toreo</title>
     <sub-title>⑯</sub-title>
     <desc>"Historia del Toreo" descubre los orígenes y secretos del toreo, resaltando a sus figuras más icónicas y su influencia en la cultura a lo largo del tiempo.</desc>
@@ -144717,7 +144659,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225103400 +0100" stop="20261225103800 +0100" channel="Onetoro">
+  <programme start="20261225112600 +0100" stop="20261225112900 +0100" channel="Onetoro">
     <title>Azpeitia y Sus Plazas. Historia de la Tauromaquia</title>
     <sub-title>⑯</sub-title>
     <desc>Analizamos con Domingo Delgado de la Cámara anécdotas e hechos sobre la historia de la Tauromaquia.</desc>
@@ -144726,7 +144668,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225103800 +0100" stop="20261225104100 +0100" channel="Onetoro">
+  <programme start="20261225112900 +0100" stop="20261225113200 +0100" channel="Onetoro">
     <title>Lucio Sandín. Historias del Toreo</title>
     <sub-title>⑯</sub-title>
     <desc>La suerte y desgracias de Lucio Sandín, historia de un torero que triunfó brevemente pero cautivando los corazones de Sevilla.</desc>
@@ -144735,7 +144677,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225104100 +0100" stop="20261225104300 +0100" channel="Onetoro">
+  <programme start="20261225113200 +0100" stop="20261225113500 +0100" channel="Onetoro">
     <title>El Perro Paco. Historias del Toreo</title>
     <sub-title>⑯</sub-title>
     <desc>"Historia del Toreo" descubre los orígenes y secretos del toreo, resaltando a sus figuras más icónicas y su influencia en la cultura a lo largo del tiempo.</desc>
@@ -144744,7 +144686,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225104300 +0100" stop="20261225104600 +0100" channel="Onetoro">
+  <programme start="20261225113500 +0100" stop="20261225113700 +0100" channel="Onetoro">
     <title>Aprendiz 4. La divisa. Aprende con Daiki</title>
     <sub-title>⑯</sub-title>
     <desc>El Sensei Domingo le encarga a Daiki averiguar un nuevo concepto taurino.</desc>
@@ -144753,7 +144695,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225104600 +0100" stop="20261225104900 +0100" channel="Onetoro">
+  <programme start="20261225113700 +0100" stop="20261225113900 +0100" channel="Onetoro">
     <title>La obra social de la Maestranza. Historias del Toreo</title>
     <sub-title>⑯</sub-title>
     <desc>La biblioteca antigua de la Real Maestranza de Caballería de Sevilla realiza una gran labor social de manera altruista en Sevilla desde la época de Alfonso XIII.</desc>
@@ -144762,84 +144704,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225104900 +0100" stop="20261225113500 +0100" channel="Onetoro">
-    <title>Esportón de Historias. Pablo Aguado, Pepe Luis Segura y José Varona</title>
-    <sub-title>⑯</sub-title>
-    <desc>(Toros) Estrenamos ESPORTÓN DE HISTORIAS, un programa de entrevistas dirigido y presentado por Álvaro Acevedo. En este esportón caben todos los protagonistas del Toreo, desde el empresario hasta el reventa; desde el torero a su mozo de espadas; desde el ganadero hasta el picador; desde la primera figura hasta el último bohemio... Aquí caben los recuerdos y los sueños; los éxitos y los miedos; los fracasos y las esperanzas. Ven a conocer este lugar para la reflexión, la libertad y la valentía. ESPORTÓN DE HISTORIAS, una serie original de ONETORO TV.</desc>
-    <category>Toros</category>
-    <icon src="https://vod.onetoro.tv/EPG/ESPORTON_CAPITULO_PABLO_AGUADO_200x296.jpeg"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261225113500 +0100" stop="20261225113700 +0100" channel="Onetoro">
-    <title>Historia de la Tauromaquia: Puerta de Alcala</title>
-    <sub-title>⑯</sub-title>
-    <desc>(Toros) Conocemos la historia de la Tauromaquia de la mano de Domingo Delgado de la Cámara.</desc>
-    <category>Toros</category>
-    <icon src="https://vod.onetoro.tv/EPG/H_T_puertaalcala.jpeg"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261225113700 +0100" stop="20261225114400 +0100" channel="Onetoro">
-    <title>Curso Práctico de Toreo. 9-Toreo sobre los pies.</title>
-    <sub-title>⑯</sub-title>
-    <desc>(Toros) En este episodio el maestro Eduardo Dávila Miura nos enseña a ejecutar el toreo sobre los pies.</desc>
-    <category>Toros</category>
-    <icon src="https://vod.onetoro.tv/EPG/CURSO_TOREO_9_200x296.jpeg"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261225114400 +0100" stop="20261225114700 +0100" channel="Onetoro">
-    <title>Historia de la Tauromaquia: Plaza de Toros Carretera de Aragón</title>
-    <sub-title>⑯</sub-title>
-    <desc>Domingo Delgado de la Cámara nos cuenta la historia de la Plaza de de toros de la Carretera de Aragón.</desc>
-    <icon src="https://epg.onetoro.tv/Hist_Tauromaq_200x296.jpg"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261225114700 +0100" stop="20261225115000 +0100" channel="Onetoro">
-    <title>Historia de la Tauromaquia. Los Bienvenida</title>
-    <sub-title>⑯</sub-title>
-    <desc>(Toros) Domingo Delgado de la Cámara nos habla de la saga de los Bienvenida.</desc>
-    <category>Toros</category>
-    <icon src="https://vod.onetoro.tv/EPG/H_T_bienvenida.jpeg"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261225115000 +0100" stop="20261225115200 +0100" channel="Onetoro">
-    <title>Pepín Martín Vazquez. Historias del Toreo</title>
-    <sub-title>⑯</sub-title>
-    <desc>El protagonista de la película “Currito de la Cruz” y sus curiosidades como torero jubilado.</desc>
-    <icon src="https://epg.onetoro.tv/cartela_HT_200x296.jpg"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261225115200 +0100" stop="20261225120100 +0100" channel="Onetoro">
-    <title>Curso Práctico de Toreo. 10-Como coger la muleta.</title>
-    <sub-title>⑯</sub-title>
-    <desc>(Toros) En este episodio aprendemos a como coger la muleta de una manera adecuada.</desc>
-    <category>Toros</category>
-    <icon src="https://vod.onetoro.tv/EPG/CURSO_TOREO_10_200x296.jpeg"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261225120100 +0100" stop="20261225130100 +0100" channel="Onetoro">
-    <title>Grana y oro. Especial de navidad 1</title>
-    <sub-title>⑯</sub-title>
-    <desc>... sin detalles</desc>
-    <icon src="https://epg.onetoro.tv/GRANA_ORO_especialnavidad2_vertical_204.jpg"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261225130100 +0100" stop="20261225130500 +0100" channel="Onetoro">
+  <programme start="20261225113900 +0100" stop="20261225114300 +0100" channel="Onetoro">
     <title>Sonidos de la tarde. Roca Rey</title>
     <sub-title>⑯</sub-title>
     <desc>Roca Rey cuajó una tarde inolvidable en Valencia con el toro Frenoso, de Victoriano del Río, que ya es historia de las Fallas y de la Tauromaquia. Así lo vivimos desde dentro en OneToro.</desc>
@@ -144848,7 +144713,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225130500 +0100" stop="20261225130700 +0100" channel="Onetoro">
+  <programme start="20261225114300 +0100" stop="20261225114500 +0100" channel="Onetoro">
     <title>Historia de la Tauromaquia: Triana</title>
     <sub-title>⑯</sub-title>
     <desc>(Toros)</desc>
@@ -144858,7 +144723,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225130700 +0100" stop="20261225131700 +0100" channel="Onetoro">
+  <programme start="20261225114500 +0100" stop="20261225115500 +0100" channel="Onetoro">
     <title>Curso Práctico de Toreo. 7-La Verónica.</title>
     <sub-title>⑯</sub-title>
     <desc>(Toros) En este episodio el maestro Eduardo Dávila Miura nos enseña como ejecutar la suerte de la verónica.</desc>
@@ -144868,25 +144733,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225131700 +0100" stop="20261225132000 +0100" channel="Onetoro">
-    <title>Aprendiz 7. El regatón. Aprende con Daiki</title>
-    <sub-title>⑯</sub-title>
-    <desc>El Sensei Domingo le encarga a Daiki averiguar un nuevo concepto taurino.</desc>
-    <icon src="https://epg.onetoro.tv/cartela_daiki_200x296.jpg"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261225132000 +0100" stop="20261225132300 +0100" channel="Onetoro">
-    <title>7. Erika y Morante. Estar al Quite</title>
-    <sub-title>⑯</sub-title>
-    <desc>La elegancia y santander, Erika nos enseña cómo se va a la feria del Norte, Santander.</desc>
-    <icon src="https://epg.onetoro.tv/EP1_cartela_erika_200x296.jpg"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261225132300 +0100" stop="20261225132500 +0100" channel="Onetoro">
+  <programme start="20261225115500 +0100" stop="20261225115700 +0100" channel="Onetoro">
     <title>El indulto de Cobradiezmo. Historias del Toreo</title>
     <sub-title>⑯</sub-title>
     <desc>Alvaro Acevedo nos cuenta cómo se llegó a un acuerdo entre la ganadería de Victorino y la Maestranza, y cómo eso llevó al indulto de Cobradiezmos.</desc>
@@ -144895,7 +144742,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225132500 +0100" stop="20261225132800 +0100" channel="Onetoro">
+  <programme start="20261225115700 +0100" stop="20261225120000 +0100" channel="Onetoro">
     <title>La pierna del Tato. Historias del Toreo</title>
     <sub-title>⑯</sub-title>
     <desc>"Historia del Toreo" descubre los orígenes y secretos del toreo, resaltando a sus figuras más icónicas y su influencia en la cultura a lo largo del tiempo.</desc>
@@ -144904,36 +144751,16 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225132800 +0100" stop="20261225133100 +0100" channel="Onetoro">
-    <title>El Chofre. Historia de la Tauromaquia</title>
+  <programme start="20261225120000 +0100" stop="20261225130000 +0100" channel="Onetoro">
+    <title>Grana y oro. Especial de navidad 1</title>
     <sub-title>⑯</sub-title>
-    <desc>Analizamos con Domingo Delgado de la Cámara anécdotas e hechos sobre la historia de la Tauromaquia.</desc>
-    <icon src="https://epg.onetoro.tv/Hist_Tauromaq_200x296.jpg"/>
+    <desc>... sin detalles</desc>
+    <icon src="https://epg.onetoro.tv/GRANA_ORO_especialnavidad2_vertical_204.jpg"/>
     <rating system="ES">
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225133100 +0100" stop="20261225133300 +0100" channel="Onetoro">
-    <title>Historia de la Tauromaquia: Calle Pureza.</title>
-    <sub-title>⑯</sub-title>
-    <desc>(Toros)</desc>
-    <category>Toros</category>
-    <icon src="https://vod.onetoro.tv/EPG/H_T_callepureza.jpeg"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261225133300 +0100" stop="20261225134200 +0100" channel="Onetoro">
-    <title>Curso Práctico de Toreo. 8-La media verónica.</title>
-    <sub-title>⑯</sub-title>
-    <desc>(Toros) En este episodio el maestro Eduardo Dávila Miura nos enseña como ejecutar la media verónica.</desc>
-    <category>Toros</category>
-    <icon src="https://vod.onetoro.tv/EPG/CURSO_TOREO_8_200x296.jpeg"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-  </programme>
-  <programme start="20261225134200 +0100" stop="20261225135400 +0100" channel="Onetoro">
+  <programme start="20261225130000 +0100" stop="20261225131200 +0100" channel="Onetoro">
     <title>La cuadrilla de Talavante. Cuadrillas</title>
     <sub-title>⑯</sub-title>
     <desc>Ambel y Montes nos enseñan cómo es trabajar para un torero con el renombre de Talavante.</desc>
@@ -144942,7 +144769,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225135400 +0100" stop="20261225142500 +0100" channel="Onetoro">
+  <programme start="20261225131200 +0100" stop="20261225134200 +0100" channel="Onetoro">
     <title>Miura. Mayorales</title>
     <sub-title>⑯</sub-title>
     <desc>Antonio Domínguez López es desde enero de 2019 es el mayoral de la legendaria ganadería de Miura, una de las más emblemáticas de la historia del toreo.</desc>
@@ -144951,7 +144778,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225142500 +0100" stop="20261225142700 +0100" channel="Onetoro">
+  <programme start="20261225134200 +0100" stop="20261225134400 +0100" channel="Onetoro">
     <title>Historia de la Tauromaquia: Iglesia de San Gines</title>
     <sub-title>⑯</sub-title>
     <desc>Domingo Delgado de la Cámara nos cuenta la historia de la Iglesia de San Ginés.</desc>
@@ -144960,7 +144787,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225142700 +0100" stop="20261225143500 +0100" channel="Onetoro">
+  <programme start="20261225134400 +0100" stop="20261225135300 +0100" channel="Onetoro">
     <title>Curso Práctico de Toreo. 15-Pase de pecho.</title>
     <sub-title>⑯</sub-title>
     <desc>(Toros) En este episodio el maestro Eduardo Dávila Miura nos enseña a ejecutar el pase de pecho.</desc>
@@ -144970,7 +144797,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225143500 +0100" stop="20261225143800 +0100" channel="Onetoro">
+  <programme start="20261225135300 +0100" stop="20261225135600 +0100" channel="Onetoro">
     <title>Aprendiz 20. El color Blanco y el pañuelo rojo. Aprende con Daiki</title>
     <sub-title>⑯</sub-title>
     <desc>Domingo encuentra a Daiki dormido en medio de la ciudad y descubre que no ha preguntado lo que le mandó en el capítulo anterior, toca hacerlo ahora.</desc>
@@ -144979,7 +144806,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225143800 +0100" stop="20261225144000 +0100" channel="Onetoro">
+  <programme start="20261225135600 +0100" stop="20261225135800 +0100" channel="Onetoro">
     <title>Aprendiz 15. Primera Corrida en las Ventas. Aprende con Daiki</title>
     <sub-title>⑯</sub-title>
     <desc>¿Cuándo fue la primera corrida celebrada en Las Ventas? Daiki parece tenerlo claro, aunque Domingo se lo niega, y afirma que es más difícil de averiguar de lo que parece.</desc>
@@ -144988,7 +144815,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225144000 +0100" stop="20261225144300 +0100" channel="Onetoro">
+  <programme start="20261225135800 +0100" stop="20261225140100 +0100" channel="Onetoro">
     <title>El 21 de abril de Juan Belmonte. Historias del Toreo</title>
     <sub-title>⑯</sub-title>
     <desc>Hace 110 años, Juan Belmonte mataba su primera corrida de Miura, por culpa de una cogida días antes se especulaba que no estaría pero se presentó a las 5 de la tarde haciendo una faena memorable llegando a hombros hasta su casa en Triana.</desc>
@@ -144997,7 +144824,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225144300 +0100" stop="20261225144600 +0100" channel="Onetoro">
+  <programme start="20261225140100 +0100" stop="20261225140400 +0100" channel="Onetoro">
     <title>Plaza de Toros de Málaga. Historia de la Tauromaquia</title>
     <sub-title>⑯</sub-title>
     <desc>Conocemos con Domingo Delgado de la Cámara la historia de la plaza de Toros de Málaga.</desc>
@@ -145006,7 +144833,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225144600 +0100" stop="20261225144900 +0100" channel="Onetoro">
+  <programme start="20261225140400 +0100" stop="20261225140700 +0100" channel="Onetoro">
     <title>Plaza de Toros de Huesca. Historia de la Tauromaquia</title>
     <sub-title>⑯</sub-title>
     <desc>Domingo Delgado de la Cámara nos cuenta la historia de la Plaza de Toros de Huesca.</desc>
@@ -145015,7 +144842,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225144900 +0100" stop="20261225145200 +0100" channel="Onetoro">
+  <programme start="20261225140700 +0100" stop="20261225141000 +0100" channel="Onetoro">
     <title>2. Los Jugadores del Madrid. Estar al Quite</title>
     <sub-title>⑯</sub-title>
     <desc>Erika nos sigue mostrando los distintos estilos con los que se va a San Isidro y nos presenta a los invitados más especiales.</desc>
@@ -145024,7 +144851,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225145200 +0100" stop="20261225150400 +0100" channel="Onetoro">
+  <programme start="20261225141000 +0100" stop="20261225142200 +0100" channel="Onetoro">
     <title>EP 3_Cuadrillas_SEBASTIÁN GUERRA</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
@@ -145033,7 +144860,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225150400 +0100" stop="20261225164500 +0100" channel="Onetoro">
+  <programme start="20261225142200 +0100" stop="20261225160300 +0100" channel="Onetoro">
     <title>El Momento de la Verdad.</title>
     <sub-title>⑯</sub-title>
     <desc>(Toros) Miguel emigra de Andalucía a Cataluña para poder ganarse la vida. Ante la corrupción moral a la que asiste, decide intentar triunfar en el mundo del toreo, sin saber que la corrupción es aun mayor, y que nadie le ayudará a cambio de nada.</desc>
@@ -145043,11 +144870,20 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225164500 +0100" stop="20261225170000 +0100" channel="Onetoro">
+  <programme start="20261225160300 +0100" stop="20261225161000 +0100" channel="Onetoro">
     <title>Sonidos de la Tarde. López Chaves</title>
     <sub-title>⑯</sub-title>
     <desc>... sin detalles</desc>
     <icon src="https://epg.onetoro.tv/ep3_sonidos_200.jpg"/>
+    <rating system="ES">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261225161000 +0100" stop="20261225170000 +0100" channel="Onetoro">
+    <title>A la Cara. Especial Roca Rey y Morante</title>
+    <sub-title>⑯</sub-title>
+    <desc>... sin detalles</desc>
+    <icon src="https://epg.onetoro.tv/especial_rocarey_200.jpg"/>
     <rating system="ES">
       <value>16</value>
     </rating>
@@ -145665,7 +145501,16 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261226033300 +0100" stop="20261226033600 +0100" channel="Onetoro">
+  <programme start="20261226033200 +0100" stop="20261226033400 +0100" channel="Onetoro">
+    <title>El trabajo del ayuda. Aprende a ver toros</title>
+    <sub-title>⑯</sub-title>
+    <desc>Raúl de la Fe nos habla sobre los distintos trabajos que tiene el ayuda en la cuadrilla.</desc>
+    <icon src="https://epg.onetoro.tv/AVT_generica_200x296.jpg"/>
+    <rating system="ES">
+      <value>16</value>
+    </rating>
+  </programme>
+  <programme start="20261226033400 +0100" stop="20261226033600 +0100" channel="Onetoro">
     <title>Los cambios de tercio. Aprende a ver toros</title>
     <sub-title>⑯</sub-title>
     <desc>Aprendemos con Carmelo López sobre los cambios de tercio y los distintos tipos que hay.</desc>
@@ -194944,7 +194789,6 @@
 · Reparto: Monica Raymund, Jesse Spencer, Lauren German, Taylor Kinney, Yuri Sardarov, Charlie Barnett.
 · Productora: Universal Television, Wolf Films.</desc>
     <category>Series, Acción</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MDIVINIP1481841"/>
     <rating system="ES">
       <value>12</value>
     </rating>
@@ -194960,7 +194804,6 @@
 · Reparto: Monica Raymund, Jesse Spencer, Lauren German, Taylor Kinney, Yuri Sardarov, Charlie Barnett.
 · Productora: Universal Television, Wolf Films.</desc>
     <category>Series, Acción</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MDIVINIP1481842"/>
     <rating system="ES">
       <value>12</value>
     </rating>
@@ -194976,7 +194819,6 @@
 · Reparto: Monica Raymund, Jesse Spencer, Lauren German, Taylor Kinney, Yuri Sardarov, Charlie Barnett.
 · Productora: Universal Television, Wolf Films.</desc>
     <category>Series, Acción</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MDIVINIP1492884"/>
     <rating system="ES">
       <value>12</value>
     </rating>
@@ -195880,7 +195722,7 @@
 · País: Estados Unidos
 · Reparto: Matt Czuchry, Bruce Greenwood, Melina Kanakaredes, Shaunette Renée Wilson, Morris Chestnut.</desc>
     <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MDIVINIP1723677"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MDIVINIP1779717"/>
     <rating system="ES">
       <value>16</value>
     </rating>
@@ -195895,6 +195737,7 @@
 · País: Estados Unidos
 · Reparto: Matt Czuchry, Shaunette Renée Wilson, Bruce Greenwood, Morris Chestnut.</desc>
     <category>Series, Drama</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MDIVINIP1861377"/>
     <rating system="ES">
       <value>16</value>
     </rating>
@@ -195909,6 +195752,7 @@
 · País: Estados Unidos
 · Reparto: Matt Czuchry, Shaunette Renée Wilson, Bruce Greenwood, Morris Chestnut.</desc>
     <category>Series, Drama</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MDIVINIP1861378"/>
     <rating system="ES">
       <value>16</value>
     </rating>
@@ -195923,6 +195767,7 @@
 · País: Estados Unidos
 · Reparto: Matt Czuchry, Shaunette Renée Wilson, Bruce Greenwood, Morris Chestnut.</desc>
     <category>Series, Drama</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MDIVINIP1861379"/>
     <rating system="ES">
       <value>16</value>
     </rating>
@@ -195937,6 +195782,7 @@
 · País: Estados Unidos
 · Reparto: Matt Czuchry, Shaunette Renée Wilson, Bruce Greenwood, Morris Chestnut.</desc>
     <category>Series, Drama</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MDIVINIP1861380"/>
     <rating system="ES">
       <value>16</value>
     </rating>
@@ -204137,7 +203983,6 @@
 · Producción: Tom Hanks, Gary Goetzman, Steve Shareshian.
 · Productora: Playtone Productions, Walden Media, Playtone.</desc>
     <category>Cine, Aventuras</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MBEMADP770941"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -204157,7 +204002,6 @@
 · Producción: Howard W Koch Jr, Jon Davison.
 · Productora: Paramount Pictures.</desc>
     <category>Cine, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3881139"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -205338,8 +205182,10 @@
     <sub-title>2022 | ⑯</sub-title>
     <desc>(Documentales,Documental) Relaciones asesinas con Faith Jenkins.
 · País: Estados Unidos
-· Reparto: Kenzie Klem.
-· Productora: Mary Bissell, Michelle Lafitte.</desc>
+· Presenta: Faith Jenkins.
+· Dirección: Thomai Hatsios.
+· Reparto: McCayleigh Daniels, Kenzie Klem, Joy Risker.
+· Productora: Brad Bernstein, Mary Bissell, Texas Crew Productions, Michelle Lafitte.</desc>
     <category>Documentales, Documental</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTENP4485228"/>
     <rating system="ES">
@@ -205399,9 +205245,10 @@
     <sub-title>2025 | ⑯</sub-title>
     <desc>(Documentales,Documental) Abuelas asesinas.
 · País: Estados Unidos
+· Presenta: June Squibb.
 · Dirección: Christopher Mitchell.
-· Reparto: Marc Cataldi, Andrew D Erath.
-· Productora: Julie Insogna, Seth Jarrett.</desc>
+· Reparto: Marc Cataldi, Andrew D Erath, Keith Karfve, John Meacham, Kirsten Snowden, Stuart Tomlinson, Nice Vance, Jeff Weekley.
+· Productora: Josh Bingham, Julie Insogna, Seth Jarrett.</desc>
     <category>Documentales, Documental</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTENP4489664"/>
     <rating system="ES">
@@ -205413,9 +205260,10 @@
     <sub-title>2025 | ⑯</sub-title>
     <desc>(Documentales,Documental) Abuelas asesinas.
 · País: Estados Unidos
+· Presenta: June Squibb.
 · Dirección: Christopher Mitchell.
-· Reparto: Andrew D Erath.
-· Productora: Julie Insogna, Seth Jarrett.</desc>
+· Reparto: Andrew D Erath, Jeff Weekley, Valorie Crumbley, Christopher Pelant, William Kyzer Cooper, Dustin Bolt, Rosie Gaytan, Jerry Hobbs.
+· Productora: Josh Bingham, Julie Insogna, Seth Jarrett.</desc>
     <category>Documentales, Documental</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTENP4489666"/>
     <rating system="ES">
@@ -205427,8 +205275,10 @@
     <sub-title>2025 | ⑯</sub-title>
     <desc>(Documentales,Documental) Abuelas asesinas.
 · País: Estados Unidos
+· Presenta: June Squibb.
 · Dirección: Christopher Mitchell.
-· Productora: Julie Insogna, Seth Jarrett.</desc>
+· Reparto: Heidi Dunkleman, Jay Kelsey, Jason Lene, Terry Quillen, Tina Radtke, Courtney Vance, Larry Logston, Anthony McDowell.
+· Productora: Josh Bingham, Julie Insogna, Seth Jarrett.</desc>
     <category>Documentales, Documental</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTENP4489668"/>
     <rating system="ES">
@@ -205629,8 +205479,10 @@
     <sub-title>2022 | ⑯</sub-title>
     <desc>(Documentales,Documental) Relaciones asesinas con Faith Jenkins.
 · País: Estados Unidos
-· Reparto: Kenzie Klem.
-· Productora: Mary Bissell, Michelle Lafitte.</desc>
+· Presenta: Faith Jenkins.
+· Dirección: Thomai Hatsios.
+· Reparto: McCayleigh Daniels, Kenzie Klem, Joy Risker.
+· Productora: Brad Bernstein, Mary Bissell, Texas Crew Productions, Michelle Lafitte.</desc>
     <category>Documentales, Documental</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTENP4485228"/>
     <rating system="ES">
@@ -205642,7 +205494,9 @@
     <sub-title>2022 | ⑯</sub-title>
     <desc>(Documentales,Documental) Relaciones asesinas con Faith Jenkins.
 · País: Estados Unidos
-· Productora: Mary Bissell.</desc>
+· Dirección: Thomai Hatsios.
+· Reparto: James Douglas Dillon, Matthew E Montoya, Christopher Sprague.
+· Productora: Brad Bernstein, Mary Bissell, Faith Jenkins.</desc>
     <category>Documentales, Documental</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTENP4490738"/>
     <rating system="ES">
@@ -205654,7 +205508,10 @@
     <sub-title>2022 | ⑯</sub-title>
     <desc>(Documentales,Documental) Relaciones asesinas con Faith Jenkins.
 · País: Estados Unidos
-· Guion: Mary Bissell.</desc>
+· Dirección: Thomai Hatsios.
+· Reparto: Stacey A Sheffield, Faith Jenkins, Sasha Amalia West.
+· Guion: Brad Bernstein, Mary Bissell, Michael Hacker.
+· Productora: Faith in Justice Productions.</desc>
     <category>Documentales, Documental</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTENP4490740"/>
     <rating system="ES">
@@ -205666,8 +205523,10 @@
     <sub-title>2022 | ⑯</sub-title>
     <desc>(Documentales,Documental) Relaciones asesinas con Faith Jenkins.
 · País: Estados Unidos
-· Guion: Mary Bissell.
-· Productora: Michelle Lafitte.</desc>
+· Dirección: Thomai Hatsios.
+· Reparto: Jon Bureman, James Douglas Dillon, J.J Fernandez, Zachary Colmenero, Shiloh Taylor, Faith Jenkins.
+· Guion: Brad Bernstein, Mary Bissell, Michael Hacker.
+· Productora: Texas Crew Productions, Michelle Lafitte.</desc>
     <category>Documentales, Documental</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTENP4490742"/>
     <rating system="ES">
@@ -225787,7 +225646,7 @@
   </programme>
   <programme start="20261226202600 +0100" stop="20261226205700 +0100" channel="Nick JR">
     <title>Detectives animales T2 E3 · El rastro de la tuátara / El desastre en el spa de polvo</title>
-    <sub-title>2023 | TP | ★5.8/10</sub-title>
+    <sub-title>2023 | TP | ★6.0/10</sub-title>
     <desc>(Infantil,Dibujos animados) Desaparece un huevo de ave marina y culpan a un tuátara local. ¡Sam y Kit investigan! Se inunda el spa de arena de las chinchillas. ¡Sam y Kit deben averiguar la causa!
 · País: Estados Unidos
 · Dirección: Sébastien Nevé, Sebastien Le Neve, Alban Rodriguez.
@@ -225799,7 +225658,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>5.8/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261226205700 +0100" stop="20261226212800 +0100" channel="Nick JR">
@@ -229193,7 +229052,7 @@
   </programme>
   <programme start="20261229092400 +0100" stop="20261229095300 +0100" channel="Nick JR">
     <title>Las Pistas de Blue y Tú T4 E20 · El grupo de rock de Perrita Acoríris</title>
-    <sub-title>2022 | TP | ★5.8/10</sub-title>
+    <sub-title>2022 | TP | ★6.0/10</sub-title>
     <desc>(Infantil,Dibujos animados) Josh y Blue ayudan a Perrita Acoríris a terminar a tiempo una canción nueva para su concierto en Nueva York.
 · País: Canadá, Estados Unidos e Irlanda
 · Dirección: Stevie Wright.
@@ -229207,7 +229066,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>5.8/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261229095300 +0100" stop="20261229102400 +0100" channel="Nick JR">
@@ -234941,7 +234800,7 @@
   </programme>
   <programme start="20261228030200 +0100" stop="20261228032400 +0100" channel="Nickelodeon HD">
     <title>Sunny Day T1 E32 · El gran día de Timmy</title>
-    <sub-title>2017 | TP | ★6.2/10</sub-title>
+    <sub-title>2017 | TP | ★6.4/10</sub-title>
     <desc>(Infantil,Preescolar) Sunny y sus amigos se ocupan de los trabajos de Timmy durante un día para que viva su sueño de ser una estrella del rock y pueda tocar con los Surf Bros. El día se vuelve caótico, pero todo acaba con un concierto maravilloso.
 · País: Estados Unidos y Reino Unido
 · Dirección: Shawn Seles, Dave Barton Thomas, Joey So.
@@ -234953,7 +234812,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261228032400 +0100" stop="20261228034600 +0100" channel="Nickelodeon HD">
@@ -235077,7 +234936,7 @@
   </programme>
   <programme start="20261228055600 +0100" stop="20261228062700 +0100" channel="Nickelodeon HD">
     <title>Marsupilamis (dobles) T1 E6 · ¡Cómo pica! / Desastre arqueológico</title>
-    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Infantil,Dibujos animados) El Chahuta organiza un concurso de comer chili y pronto se ve que Marcel hace trampa. Hope se lleva el cucharón especial de la abuela al parque, pero acaba en la excavación arqueológica del profesor López.
 · País: Bélgica y Francia
 · Dirección: Célestine Plays.
@@ -235089,7 +234948,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261228062700 +0100" stop="20261228064600 +0100" channel="Nickelodeon HD">
